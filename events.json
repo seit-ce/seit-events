@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastChecked": "2026-11-30T09:00:00+08:00",
+  "lastChecked": "2026-12-03T09:00:00+08:00",
   "method": "Web crawl of organiser sites, venue calendars and event listings",
-  "sources": 85
+  "sources": 71
  },
  "events": [
   {
@@ -1002,6 +1002,44 @@
    "id": "ant26"
   },
   {
+   "id": "scc26",
+   "name": "Singapore Cyber Conquest 2026",
+   "start": "2026-10-14",
+   "end": "2026-10-14",
+   "dateStatus": "reported",
+   "dateNote": "CSA page says 14 Sep; SICW agenda says 14 Oct (more likely). Student and Open categories.",
+   "venue": "Singapore (SICW 2026)",
+   "org": "Cyber Security Agency of Singapore",
+   "desc": "CSA's national capture-the-flag competition with a student category, held at Singapore International Cyber Week.",
+   "type": "competition",
+   "fit": {
+    "cns": [
+     3,
+     "'Security Vulnerability Testing', 'IT Security'"
+    ],
+    "csf": [
+     3,
+     "security assessment and testing"
+    ],
+    "ssi": [
+     1,
+     "'Cybersecurity for Physical System'"
+    ]
+   },
+   "aud": [
+    "Students"
+   ],
+   "cost": "Check site",
+   "url": "https://www.csa.gov.sg/news-events/events/singapore-cyber-conquest-2026/",
+   "reg": "closed",
+   "source": {
+    "label": "SICW",
+    "url": "https://www.sicw.gov.sg/agenda/singapore-cyber-conquest/"
+   },
+   "checked": "2026-12-03",
+   "added": "2026-12-03"
+  },
+  {
    "added": "2026-11-15",
    "aud": [
     "Staff",
@@ -1154,6 +1192,49 @@
    "url": "https://www.a-star.edu.sg/artc/news-events/2026/switch-beyond-2026",
    "venue": "Marina Bay Sands Expo & Convention Centre, Singapore",
    "id": "switch26"
+  },
+  {
+   "id": "stack26",
+   "name": "STACK Conference 2026",
+   "start": "2026-11-04",
+   "end": "2026-11-05",
+   "dateStatus": "confirmed",
+   "dateNote": "Pre-conference workshops on 3 Nov",
+   "venue": "Sands Expo & Convention Centre, Singapore",
+   "org": "GovTech Singapore",
+   "desc": "GovTech's biennial flagship tech conference with a new STACK Expo.",
+   "type": "conference",
+   "fit": {
+    "iad": [
+     2,
+     "'Software Development Practices', 'Mobile Apps Development'"
+    ],
+    "cns": [
+     2,
+     "'IT Security', 'Cloud Security'"
+    ],
+    "cmo": [
+     2,
+     "cloud service operation, DevOps"
+    ],
+    "csf": [
+     1,
+     "system security"
+    ]
+   },
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "cost": "Paid",
+   "url": "https://www.developer.tech.gov.sg/communities/events/conferences/stack-conference-2026/overview",
+   "reg": "closed",
+   "source": {
+    "label": "GovTech Developer Portal",
+    "url": "https://www.developer.tech.gov.sg/communities/events/conferences/stack-conference-2026/overview"
+   },
+   "checked": "2026-12-03",
+   "added": "2026-12-03"
   },
   {
    "added": "2026-11-15",
@@ -1332,7 +1413,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Paid",
    "dateStatus": "reported",
    "desc": "One-day conference for teams building production AI systems: agents, LLM apps, evaluation and MLOps.",
@@ -1364,7 +1445,7 @@
    "url": "https://www.createwith.com/event/singapore-ai-engineering-summit-singapore-2026-dec-2026",
    "venue": "Four Points by Sheraton Singapore, Riverview",
    "id": "aies26",
-   "dateNote": "Only third-party listings found; one lists host TESTINGMIND, ~150 attendees, testing-focused. Venue per listing: Four Points by Sheraton Riverview."
+   "dateNote": "Listings only (aggregators); no official organiser site found. Hosted by TESTINGMIND; focus appears to be AI testing/quality."
   },
   {
    "id": "cysat27",
@@ -1439,7 +1520,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Paid; Business Hall pass is usually free",
    "dateNote": "Business Hall 2–3 Mar; AI Security Summit 1 Mar. Black Hat's events page still shows TBA.",
    "dateStatus": "confirmed",
@@ -1512,7 +1593,7 @@
     "url": "https://www.nscc.sg/portfolio/item/new-dates-supercomputingasia-2027-1-4-march-2027/"
    },
    "ai": true,
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "added": "2026-11-15"
   },
   {
@@ -1521,7 +1602,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Free visitor registration (check site)",
    "dateStatus": "confirmed",
    "desc": "Three co-located expos on photonics, semiconductors and embedded electronics; exhibitors include Texas Instruments and STMicroelectronics.",
@@ -1576,7 +1657,7 @@
     "label": "eco-business.com",
     "url": "https://www.eco-business.com/events/southeast-asia-data-center-cooling-thermal-management-summit-2027/"
    },
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "added": "2026-11-16"
   },
   {
@@ -1618,7 +1699,7 @@
    "aud": [
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Check site",
    "dateStatus": "reported",
    "desc": "National capture-the-flag competition focused on digital forensics and incident response, open to university, polytechnic, JC and ITE students.",
@@ -1777,7 +1858,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Visitor pass (check site)",
    "dateNote": "Listing sites give 29–30 Apr; not yet on the organiser's site.",
    "dateStatus": "reported",
@@ -1836,9 +1917,9 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Free",
-   "dateNote": "AWS has not announced 2027 dates. The 2026 summit was on 6 May.",
+   "dateNote": "Not announced by AWS; one sponsor listing shows 26-28 May 2027 which is ATxSG, so unreliable. Month inferred from past editions.",
    "dateStatus": "estimated",
    "desc": "One-day cloud conference with technical sessions, an expo and certification lounges.",
    "end": "2027-05-01",
@@ -1957,7 +2038,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Expo free; conference paid",
    "dateNote": "Runs inside ATxEnterprise; dates from ATxSG official FAQ",
    "dateStatus": "reported",
@@ -1999,7 +2080,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Check site",
    "dateNote": "ATxSummit 26–27 May at Capella (by invitation); ATxEnterprise 26–28 May at Singapore EXPO Halls 3–5.",
    "dateStatus": "confirmed",
@@ -2051,7 +2132,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Usually free",
    "dateNote": "Held late June in 2026",
    "dateStatus": "estimated",
@@ -2082,6 +2163,46 @@
    "vendor": true,
    "venue": "Singapore",
    "id": "ioe27"
+  },
+  {
+   "id": "cisco27",
+   "name": "Cisco Connect Singapore 2027",
+   "start": "2027-06-16",
+   "end": "2027-06-16",
+   "dateStatus": "reported",
+   "dateNote": "Venue TBD",
+   "venue": "Singapore (venue TBD)",
+   "org": "Cisco",
+   "desc": "Cisco's regional customer event on networking, security and AI infrastructure.",
+   "type": "conference",
+   "fit": {
+    "cns": [
+     2,
+     "'Enterprise Networking', 'Infrastructure Security'"
+    ],
+    "isn": [
+     2,
+     "'Enterprise Networking'"
+    ],
+    "dcoi": [
+     1,
+     "network installation and configuration"
+    ]
+   },
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "cost": "Check site",
+   "url": "https://www.cisco.com/site/sg/en/learn/events/cisco-connect/index.html",
+   "reg": "tbc",
+   "vendor": true,
+   "source": {
+    "label": "Cisco",
+    "url": "https://www.cisco.com/site/sg/en/learn/events/cisco-connect/index.html"
+   },
+   "added": "2026-12-03",
+   "checked": "2026-12-03"
   },
   {
    "added": "2026-11-15",
@@ -2207,7 +2328,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Paid",
    "dateNote": "Moved from June to September. A 36-hour hackathon runs 7–9 Sep.",
    "dateStatus": "confirmed",
@@ -2374,7 +2495,7 @@
     "label": "Tech Week Singapore",
     "url": "https://www.singaporetechnologyweek.com/data-centre-world"
    },
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "added": "2026-11-23"
   },
   {
@@ -2382,7 +2503,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Free trade visitor registration",
    "dateStatus": "confirmed",
    "desc": "Co-located shows including Cloud & AI Infrastructure Asia, Data Centre World Asia, Cyber Security World Asia, DevOps Live and Big Data & AI World.",
@@ -2437,7 +2558,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Exhibition pass (check site)",
    "dateStatus": "confirmed",
    "desc": "Asia's cybersecurity conference and exhibition, the anchor event of SICW.",
@@ -2482,7 +2603,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "cost": "Mostly by invitation",
    "dateNote": "Save-the-date on official SICW site",
    "dateStatus": "confirmed",
@@ -2680,7 +2801,7 @@
     "label": "switchsg.org",
     "url": "https://switchsg.org/"
    },
-   "checked": "2026-11-30",
+   "checked": "2026-12-03",
    "added": "2026-11-23"
   },
   {
