@@ -274,6 +274,8 @@ footer p { margin: 0; }
     <label class="sr" for="f-q">Search events</label>
     <input type="search" id="f-q" placeholder="Search events, venues…">
     <label class="check"><input type="checkbox" id="f-free"> Free only</label>
+    <button type="button" class="btn" id="xlsx-btn" title="Download the events that match your filters, for every year shown, as an Excel file">
+      <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></svg>Export to Excel</button>
   </div>
 </div>
 
@@ -674,6 +676,62 @@ document.addEventListener("click", ev => {
   else if (t.dataset.id) openSheet(t.dataset.id);
 });
 document.getElementById("scrim").addEventListener("click", closeSheet);
+
+/* ---------- Excel export ---------- */
+// Exports every event from the current year onward that matches the current filters (all years, not just the one on screen).
+function loadXLSX() {
+  if (window.XLSX) return Promise.resolve(window.XLSX);
+  return new Promise((ok, fail) => {
+    const s = document.createElement("script");
+    s.src = "https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js";
+    s.onload = () => ok(window.XLSX); s.onerror = () => fail(new Error("load"));
+    document.head.appendChild(s);
+  });
+}
+const DSTAT = { confirmed: "Confirmed", reported: "Unconfirmed", estimated: "Estimated" };
+async function exportExcel() {
+  const btn = document.getElementById("xlsx-btn"), label = btn.lastChild.textContent;
+  btn.setAttribute("aria-disabled", "true"); btn.lastChild.textContent = "Preparing…";
+  try {
+    const X = await loadXLSX();
+    const first = TODAY.getFullYear();
+    const list = EVENTS.filter(e => d(e.start).getFullYear() >= first && matches(e)).sort((a, b) => d(a.start) - d(b.start));
+    const fitTxt = (e, k) => { const f = fitOf(e, k); return f ? `${fitWord(f[0])} (${"★".repeat(f[0])})` : ""; };
+    const rows = list.map(e => {
+      const s = d(e.start), r = {
+        "Year": s.getFullYear(), "Month": MONTHS[s.getMonth()],
+        "Start": e.tba ? "TBA" : e.start, "End": e.tba ? "TBA" : (e.end || e.start),
+        "Event": e.name, "Type": TYPES[e.type] ? TYPES[e.type].label : "", "Venue": e.venue || "", "Organiser": e.org || "",
+        "Date status": DSTAT[e.dateStatus] || "", "Registration": status(e).label, "Cost": e.cost || "",
+        "For": (e.aud || []).join(" & "), "AI event": isAI(e) ? "Yes" : "", "Big tech": isVendor(e) ? "Yes" : ""
+      };
+      Object.entries(COURSES).forEach(([k, c]) => { r[`${c.short} (${lvShort(c.level)})`] = fitTxt(e, k); });
+      r["Description"] = e.desc || ""; r["Event link"] = e.url || ""; r["Date source"] = (e.source && e.source.url) || "";
+      return r;
+    });
+    const ws = X.utils.json_to_sheet(rows);
+    const keys = rows.length ? Object.keys(rows[0]) : [];
+    ws["!cols"] = keys.map(k => ({ wch: ({ Event: 44, Venue: 34, Description: 60, "Event link": 40, "Date source": 40, Organiser: 26, Registration: 24, Cost: 20 })[k] || Math.max(10, k.length + 2) }));
+    if (rows.length) ws["!autofilter"] = { ref: ws["!ref"] };
+    const wb = X.utils.book_new();
+    X.utils.book_append_sheet(wb, ws, "Events");
+    const sel = [state.course && COURSES[state.course].short, state.kind, state.aud, state.free && "free", state.q && `"${state.q}"`].filter(Boolean);
+    const info = X.utils.aoa_to_sheet([
+      ["SEIT Tech Events Calendar — ITE College East"], [],
+      ["Exported", `${TODAY.getDate()} ${MON[TODAY.getMonth()]} ${TODAY.getFullYear()}`],
+      ["Last web check", META && META.lastChecked ? META.lastChecked.slice(0, 10) : ""],
+      ["Events", rows.length], ["Years", `${first} onward`], ["Filters", sel.length ? sel.join(", ") : "None (all events)"],
+      ["Website", "https://vonydh.github.io/seit-events/"], [],
+      ["Always confirm dates, eligibility and fees on the organiser's site before registering."]
+    ]);
+    info["!cols"] = [{ wch: 16 }, { wch: 60 }];
+    X.utils.book_append_sheet(wb, info, "About");
+    X.writeFile(wb, `SEIT-tech-events-${iso(TODAY)}.xlsx`);
+  } catch (err) {
+    alert("Couldn't create the Excel file. Check your connection and try again.");
+  } finally { btn.removeAttribute("aria-disabled"); btn.lastChild.textContent = label; }
+}
+document.getElementById("xlsx-btn").addEventListener("click", exportExcel);
 document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !document.getElementById("sheet").hidden) closeSheet(); });
 document.getElementById("f-year").addEventListener("change", e => { state.year = +e.target.value; render(); });
 function setCourse(c) { state.course = c; state.minFit = 1; try { localStorage.setItem("seit-course", c); } catch (e) {} render(); }
