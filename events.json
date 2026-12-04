@@ -2,7 +2,7 @@
  "meta": {
   "lastChecked": "2026-12-03T09:00:00+08:00",
   "method": "Web crawl of organiser sites, venue calendars and event listings",
-  "sources": 69
+  "sources": 74
  },
  "events": [
   {
@@ -102,6 +102,39 @@
    "url": "https://gitexasia.com/",
    "venue": "Marina Bay Sands Expo, Singapore",
    "id": "gx26"
+  },
+  {
+   "checked": "2026-12-04",
+   "added": "2026-12-04",
+   "free": false,
+   "robotics": true,
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "reg": "closed",
+   "cost": "S$4–16; S$3 per student for school groups",
+   "id": "robofest26",
+   "name": "RoboFest 2026",
+   "start": "2026-04-09",
+   "end": "2026-04-12",
+   "dateStatus": "confirmed",
+   "venue": "Science Centre Singapore, Singapore",
+   "org": "Science Centre Singapore",
+   "desc": "Four-day robotics and AI festival with demos and RoboCup Singapore matches.",
+   "type": "exhibition",
+   "ai": true,
+   "fit": {
+    "ee": [
+     2,
+     "'Principles of Autonomous Robotic System', 'Autonomous System Applications', 'AI Fundamentals'"
+    ]
+   },
+   "url": "https://www.science.edu.sg/whats-on/workshops-activities/robofest",
+   "source": {
+    "label": "science.edu.sg",
+    "url": "https://www.science.edu.sg/whats-on/workshops-activities/robofest"
+   }
   },
   {
    "added": "2026-11-15",
@@ -564,6 +597,43 @@
    "id": "ioe26"
   },
   {
+   "checked": "2026-12-04",
+   "added": "2026-12-04",
+   "free": false,
+   "robotics": true,
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "reg": "closed",
+   "cost": "Check site",
+   "id": "nrc26",
+   "name": "National Robotics Competition (NRC) 2026",
+   "start": "2026-08-17",
+   "end": "2026-09-01",
+   "dateStatus": "confirmed",
+   "dateNote": "Competition 17–20 and 24–28 Aug; closing and awards 1 Sep.",
+   "venue": "Science Centre Singapore and Suntec Convention Centre, Singapore",
+   "org": "Science Centre Singapore",
+   "desc": "National robotics contest with Tertiary categories for students aged 16–20 (Regular and Open).",
+   "type": "competition",
+   "fit": {
+    "ee": [
+     3,
+     "'Principles of Autonomous Robotic System', 'Autonomous System Applications', 'Microcontroller Applications'"
+    ],
+    "iad": [
+     1,
+     "Robot programming: 'Programming Essentials'"
+    ]
+   },
+   "url": "https://www.science.edu.sg/for-schools/competitions/national-robotics-competition",
+   "source": {
+    "label": "science.edu.sg",
+    "url": "https://www.science.edu.sg/for-schools/competitions/national-robotics-competition"
+   }
+  },
+  {
    "added": "2026-11-15",
    "aud": [
     "Staff",
@@ -602,6 +672,42 @@
    "vendor": true,
    "venue": "Sands Expo & Convention Centre, Singapore",
    "id": "snow26"
+  },
+  {
+   "checked": "2026-12-04",
+   "added": "2026-12-04",
+   "free": false,
+   "robotics": true,
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "reg": "closed",
+   "cost": "Paid (S$149–599 per team)",
+   "id": "wro26",
+   "name": "World Robot Olympiad (WRO) Singapore Nationals 2026",
+   "start": "2026-09-08",
+   "end": "2026-09-11",
+   "dateStatus": "confirmed",
+   "venue": "Singapore Polytechnic, Dover Road, Singapore",
+   "org": "Space Faculty",
+   "desc": "National round of the World Robot Olympiad; Senior (age 14–19) and Future Engineers (14–22) categories suit ITE students.",
+   "type": "competition",
+   "fit": {
+    "ee": [
+     3,
+     "'Principles of Autonomous Robotic System', 'Autonomous System Applications', 'Microcontroller Applications'"
+    ],
+    "iad": [
+     1,
+     "Robot programming: 'Programming Essentials'"
+    ]
+   },
+   "url": "https://spacefaculty.asia/wro/",
+   "source": {
+    "label": "spacefaculty.asia",
+    "url": "https://spacefaculty.asia/wro/"
+   }
   },
   {
    "added": "2026-11-15",
@@ -1047,7 +1153,8 @@
    "type": "exhibition",
    "url": "https://www.industrial-transformation.com/",
    "venue": "Suntec Singapore Convention & Exhibition Centre",
-   "id": "itap26"
+   "id": "itap26",
+   "robotics": true
   },
   {
    "added": "2026-11-15",
@@ -1130,7 +1237,8 @@
    "type": "conference",
    "url": "https://roscon.ros.org/sg/2026/",
    "venue": "Lorong AI @ one-north, Singapore",
-   "id": "roscon26"
+   "id": "roscon26",
+   "robotics": true
   },
   {
    "added": "2026-11-15",
@@ -1161,7 +1269,8 @@
    "type": "conference",
    "url": "https://www.a-star.edu.sg/artc/news-events/2026/switch-beyond-2026",
    "venue": "Marina Bay Sands Expo & Convention Centre, Singapore",
-   "id": "switch26"
+   "id": "switch26",
+   "robotics": true
   },
   {
    "id": "stack26",
@@ -1526,6 +1635,45 @@
    "id": "bh27"
   },
   {
+   "checked": "2026-12-04",
+   "added": "2026-12-04",
+   "free": false,
+   "robotics": true,
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "reg": "open",
+   "cost": "Check site",
+   "id": "safmc27",
+   "name": "Singapore Amazing Flying Machine Competition (SAFMC) 2027",
+   "start": "2027-03-01",
+   "end": "2027-03-01",
+   "tba": true,
+   "dateStatus": "confirmed",
+   "dateNote": "Presentations and challenges in Mar–Apr 2027; awards ceremony in Apr.",
+   "venue": "Singapore (venue to be announced)",
+   "org": "DSO National Laboratories and Science Centre Singapore",
+   "desc": "National drone competition; ITE teams can enter the RC Fixed Wing category, and polytechnic/university teams the drone swarm and man-machine categories.",
+   "type": "competition",
+   "fit": {
+    "ee": [
+     3,
+     "'Principles of Autonomous Robotic System', 'Microcontroller Applications', 'Wireless Communications'"
+    ],
+    "iad": [
+     1,
+     "Drone programming: 'Programming Essentials'"
+    ]
+   },
+   "regNote": "Registration closes 12 Feb 2027, 5pm; 20% early-bird discount until 15 Jan 2027.",
+   "url": "https://www.safmc.com.sg/registration/",
+   "source": {
+    "label": "safmc.com.sg",
+    "url": "https://www.safmc.com.sg/"
+   }
+  },
+  {
    "id": "sca27",
    "name": "SupercomputingAsia 2027",
    "start": "2027-03-01",
@@ -1663,7 +1811,8 @@
    "type": "competition",
    "url": "https://www.a-star.edu.sg/news/press-releases/singapore-launches-first-national-embodied-ai-challenge-to-accelerate-real-world-robotics-deployment-in-manufacturing",
    "venue": "Singapore (venue to be announced)",
-   "id": "robosg27"
+   "id": "robosg27",
+   "robotics": true
   },
   {
    "aud": [
@@ -1967,7 +2116,8 @@
    "type": "exhibition",
    "url": "https://cematseasia.com/",
    "venue": "Singapore EXPO",
-   "id": "cemat27"
+   "id": "cemat27",
+   "robotics": true
   },
   {
    "added": "2026-11-15",
@@ -2103,6 +2253,41 @@
    "id": "ioe27"
   },
   {
+   "checked": "2026-12-04",
+   "added": "2026-12-04",
+   "free": false,
+   "robotics": true,
+   "aud": [
+    "Staff"
+   ],
+   "reg": "tbc",
+   "cost": "Paid (industry conference)",
+   "id": "sprint27",
+   "name": "SPRINT Robotics World Conference 2027",
+   "start": "2027-06-08",
+   "end": "2027-06-10",
+   "dateStatus": "reported",
+   "venue": "Sands Expo & Convention Centre, Singapore",
+   "org": "SPRINT Robotics",
+   "desc": "Industry conference and exhibition on inspection and maintenance robots, with live demonstrations.",
+   "type": "exhibition",
+   "fit": {
+    "ee": [
+     2,
+     "'Principles of Autonomous Robotic System', 'Autonomous System Applications', 'Sensors & Actuators'"
+    ],
+    "ssi": [
+     1,
+     "Robotic inspection: 'Video Surveillance Technology'"
+    ]
+   },
+   "url": "https://conference.sprintrobotics.org/",
+   "source": {
+    "label": "showsbee.com",
+    "url": "https://www.showsbee.com/fairs/SPRINT-Robotics-World-Conference.html"
+   }
+  },
+  {
    "id": "cisco27",
    "name": "Cisco Connect Singapore 2027",
    "start": "2027-06-16",
@@ -2141,6 +2326,44 @@
    },
    "added": "2026-12-03",
    "checked": "2026-12-03"
+  },
+  {
+   "checked": "2026-12-04",
+   "added": "2026-12-04",
+   "free": false,
+   "robotics": true,
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "reg": "tbc",
+   "cost": "Check site",
+   "id": "nrc27",
+   "name": "National Robotics Competition (NRC) 2027",
+   "start": "2027-08-01",
+   "end": "2027-08-01",
+   "tba": true,
+   "dateStatus": "estimated",
+   "dateNote": "Usually held in August; registration usually closes in early July.",
+   "venue": "Science Centre Singapore and Suntec Convention Centre, Singapore",
+   "org": "Science Centre Singapore",
+   "desc": "National robotics contest with Tertiary categories for students aged 16–20 (Regular and Open).",
+   "type": "competition",
+   "fit": {
+    "ee": [
+     3,
+     "'Principles of Autonomous Robotic System', 'Autonomous System Applications', 'Microcontroller Applications'"
+    ],
+    "iad": [
+     1,
+     "Robot programming: 'Programming Essentials'"
+    ]
+   },
+   "url": "https://www.science.edu.sg/for-schools/competitions/national-robotics-competition",
+   "source": {
+    "label": "science.edu.sg",
+    "url": "https://www.science.edu.sg/for-schools/competitions/national-robotics-competition"
+   }
   },
   {
    "added": "2026-11-15",
@@ -2263,6 +2486,44 @@
    "id": "dbx27"
   },
   {
+   "checked": "2026-12-04",
+   "added": "2026-12-04",
+   "free": false,
+   "robotics": true,
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "reg": "tbc",
+   "cost": "Paid (per team)",
+   "id": "wro27",
+   "name": "World Robot Olympiad (WRO) Singapore Nationals 2027",
+   "start": "2027-09-01",
+   "end": "2027-09-01",
+   "tba": true,
+   "dateStatus": "estimated",
+   "dateNote": "Usually held in September; registration usually opens in March.",
+   "venue": "Singapore (venue to be announced)",
+   "org": "Space Faculty",
+   "desc": "National round of the World Robot Olympiad; Senior (age 14–19) and Future Engineers (14–22) categories suit ITE students.",
+   "type": "competition",
+   "fit": {
+    "ee": [
+     3,
+     "'Principles of Autonomous Robotic System', 'Autonomous System Applications', 'Microcontroller Applications'"
+    ],
+    "iad": [
+     1,
+     "Robot programming: 'Programming Essentials'"
+    ]
+   },
+   "url": "https://spacefaculty.asia/wro/",
+   "source": {
+    "label": "spacefaculty.asia",
+    "url": "https://spacefaculty.asia/wro/"
+   }
+  },
+  {
    "aud": [
     "Staff"
    ],
@@ -2351,6 +2612,48 @@
    "added": "2026-11-15"
   },
   {
+   "added": "2026-12-04",
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "checked": "2026-12-04",
+   "cost": "Check site",
+   "dateNote": "Organisers say they are building towards ITAP 2027; usually October.",
+   "dateStatus": "estimated",
+   "desc": "Industry 4.0 conference and showcase on automation, AI, robotics and smart manufacturing.",
+   "end": "2027-10-01",
+   "fit": {
+    "bis": [
+     1,
+     "Smart manufacturing systems: 'Enterprise Systems Process'"
+    ],
+    "cns": [
+     1,
+     "OT security: 'Infrastructure Security'"
+    ],
+    "ee": [
+     3,
+     "AI & Automation: 'AI Applications', 'Autonomous System Applications'"
+    ]
+   },
+   "free": false,
+   "name": "Industrial Transformation Asia-Pacific (ITAP) 2027",
+   "org": "Deutsche Messe (Hannover Messe) & Singapore Manufacturing Federation",
+   "reg": "tbc",
+   "source": {
+    "label": "www.hannovermesse.de",
+    "url": "https://www.hannovermesse.de/en/news/news-articles/itap-to-return-in-october-2026-ahead-of-full-scale-2027-edition"
+   },
+   "start": "2027-10-01",
+   "type": "exhibition",
+   "url": "https://www.industrial-transformation.com/",
+   "venue": "Suntec Singapore Convention & Exhibition Centre",
+   "id": "itap27",
+   "tba": true,
+   "robotics": true
+  },
+  {
    "added": "2026-11-15",
    "aud": [
     "Staff",
@@ -2399,6 +2702,44 @@
    "vendor": true,
    "venue": "Singapore",
    "id": "msai27"
+  },
+  {
+   "checked": "2026-12-04",
+   "added": "2026-12-04",
+   "free": false,
+   "robotics": true,
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "reg": "tbc",
+   "cost": "Check site",
+   "id": "roscon27",
+   "name": "ROSCon Singapore 2027",
+   "start": "2027-10-01",
+   "end": "2027-10-01",
+   "tba": true,
+   "dateStatus": "estimated",
+   "dateNote": "Held in October in 2025 and 2026; 2027 not announced.",
+   "venue": "Singapore (venue to be announced)",
+   "org": "Open Robotics with National Robotics Programme",
+   "desc": "Conference for the open-source Robot Operating System (ROS) community, usually with a hackathon.",
+   "type": "conference",
+   "fit": {
+    "ee": [
+     3,
+     "'Principles of Autonomous Robotic System', 'Autonomous System Applications'"
+    ],
+    "iad": [
+     1,
+     "Programming for robots: 'Programming Essentials'"
+    ]
+   },
+   "url": "https://roscon.ros.org/",
+   "source": {
+    "label": "roscon.ros.org",
+    "url": "https://roscon.ros.org/sg/2026/"
+   }
   },
   {
    "id": "dcw27",
