@@ -9,7 +9,11 @@ This repository is the public website (GitHub Pages) for a calendar of IT, elect
 Do the FULL search in steps 2 and 3 on every run, even if events were checked recently. Expect roughly 30-60 web searches. Prefer opening the organiser's own page (WebFetch) to confirm dates; if a site cannot be fetched, use the search result snippets and keep dateStatus "reported".
 
 1. Read `events.json`. Today's date: run `TZ=Asia/Singapore date +%F`.
-2. For every event that has not ended yet (end >= today), and every event with dateStatus "estimated" or "reported", search for updates: confirmed dates, venue, registration opening, official registration URL. Prefer the organiser's own site; listing/aggregator sites only count as "reported".
+2. RE-CHECK EVERY UPCOMING EVENT (this is the most important step). For EVERY event that has not ended yet (end >= today), one by one, open the organiser's own event page (WebFetch; fall back to a web search for "<event name> <year> dates") and compare it with events.json. Check: start/end dates, venue, whether exact dates are now announced (tba -> real dates), postponement or cancellation, registration status (tbc/interest/open/closed), registration URL, cost/free entry, and the event name. Update any field that changed. Also upgrade dateStatus when better evidence exists (estimated -> reported -> confirmed).
+   - Whenever dates, venue, registration status, cost or cancellation change, set "updated" = today and "changeNote" = one short plain sentence saying what changed, e.g. "Dates moved from 12-14 May to 19-21 May 2027." or "Registration is now open." or "Cancelled by the organiser." The website shows an "Updated" badge for 3 weeks.
+   - If an event is cancelled, keep it, add "Cancelled" at the start of desc, set reg "closed" and explain in changeNote. If postponed, move the dates and explain in changeNote.
+   - Never overwrite confirmed organiser dates with an aggregator's different dates; note the conflict in dateNote instead.
+   - Set "checked" = today on every event you re-checked, changed or not.
 3. Search for NEW relevant events for the current year and the next two years only (e.g. in 2026: 2026, 2027 and 2028; in 2027: 2027, 2028 and 2029). Do NOT search for or add events beyond current year + 2. The website shows exactly these three years. For well-known annual events with no announced dates, add estimated (tba: true, usual month) editions within this window. Run searches such as: "Singapore tech conference <year>", "Singapore cybersecurity conference <year>", "Singapore data centre conference <year>", "Singapore cloud conference <year>", "Singapore electronics semiconductor exhibition <year>", "Singapore security systems CCTV exhibition <year>", "Singapore student CTF competition <year>", "Singapore Expo Marina Bay Sands Suntec IT exhibition <year>".
    - Big tech company events in Singapore (set "vendor": true): AWS Summit Singapore, AWS Public Sector Day Singapore (with GovInsider, usually late Sep/early Oct at Raffles City), Microsoft AI Tour, Google Cloud events and Google I/O Extended / DevFest (GDG Singapore), OpenAI, Anthropic (Claude), Snowflake World Tour, Databricks Data + AI World Tour, Oracle AI World Tour, Salesforce Agentforce World Tour, Red Hat Summit: Connect, IBM Think, NVIDIA, Cisco, Huawei Cloud, Alibaba Cloud.
    - ALL AI events in Singapore (set "ai": true on AI-focused events): "Singapore AI conference <year>", "Singapore AI summit <year>", "generative AI agentic AI summit Singapore <year>", "AI hackathon Singapore students <year>", e.g. The AI Summit Singapore (ATxSG), SuperAI, GITEX AI Asia, GENAIX, AI Engineering Summit, major AI research conferences held in Singapore, AI Singapore's National AI Student Challenge.
@@ -20,7 +24,7 @@ Do the FULL search in steps 2 and 3 on every run, even if events were checked re
 4. Edit `events.json` with a script (keep valid JSON, UTF-8, keep the `{"meta":..., "events":[...]}` shape, sort events by start). Set `checked` = today on every event you verified; set `added` = today on new events. Never delete events (past events stay as history), except ones clearly not relevant to the courses below or not held in Singapore.
 5. Update meta: `lastChecked` = current time ISO 8601 with +08:00 offset; `sources` = number of distinct source URLs across all events.
 6. Validate: `python3 -c "import json;d=json.load(open('events.json'));print(len(d['events']))"`. Then commit to `main` with message "Update events YYYY-MM-DD: <short summary>" and push to `main` directly (no pull request; GitHub Pages publishes from main).
-7. Finish with a short summary: events changed (what changed), events added, anything a human should check.
+7. Finish with a short summary: every upcoming event whose details changed (with the change), events added, and anything a human should check.
 
 ## Event schema (each item in events.json "events" array)
 {
@@ -42,7 +46,8 @@ Do the FULL search in steps 2 and 3 on every run, even if events were checked re
  "source": { "label": "site name", "url": "https URL where the dates were found" },
  "robotics": true for robotics, drone and autonomous-systems events (the page shows a Robotics badge and filter),
  "vendor": true only for events run by a big tech company (AWS, Google, Microsoft, OpenAI, Anthropic, Snowflake, Databricks, Oracle, Salesforce, Red Hat, IBM, NVIDIA, Cisco, Huawei, Alibaba…); the page shows a "Big tech" badge and filter,
- "checked": "YYYY-MM-DD", "added": "YYYY-MM-DD" (new events only)
+ "checked": "YYYY-MM-DD", "added": "YYYY-MM-DD" (new events only),
+ "updated": "YYYY-MM-DD" and "changeNote": "what changed" (only when an existing event's details changed)
 }
 
 ## Course keys and ITE modules (ITE College East SEIT)

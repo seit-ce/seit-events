@@ -101,7 +101,8 @@ main { padding-block: 18px 44px; display: flex; flex-direction: column; gap: 18p
 
 /* Course filter */
 #f-course { font-weight: 600; max-width: 100%; }
-#f-course.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); color: var(--accent); }
+#f-course { max-width: 250px; } #f-show { max-width: 210px; } #f-q { width: 170px; }
+#f-course.on, #f-show.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); color: var(--accent); }
 .fbar { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; padding: 10px 14px; }
 .fbar strong { font-family: var(--font-display); }
 .best { color: var(--muted); font-size: 12.5px; line-height: 1.35; }
@@ -114,6 +115,7 @@ main { padding-block: 18px 44px; display: flex; flex-direction: column; gap: 18p
 .b-ended { background: var(--surface-2); color: var(--off); }
 .b-free { background: color-mix(in srgb, var(--ok) 15%, var(--surface)); color: var(--ok); letter-spacing: .04em; }
 .b-vendor { background: color-mix(in srgb, var(--vendor) 14%, var(--surface)); color: var(--vendor); }
+.b-upd { background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent); }
 .b-est { border: 1px dashed var(--line); color: var(--muted); font-weight: 600; }
 .b-robo { background: color-mix(in srgb, var(--robo) 15%, var(--surface)); color: var(--robo); }
 .b-fit { background: color-mix(in srgb, var(--k) 15%, var(--surface)); color: var(--k); }
@@ -259,23 +261,25 @@ footer p { margin: 0; }
     <label class="sr" for="f-course">Course</label>
     <select id="f-course"></select>
     <div class="grow"></div>
-    <label class="sr" for="f-kind">Event kind</label>
-    <select id="f-kind">
+    <label class="sr" for="f-show">Show</label>
+    <select id="f-show">
       <option value="">All events</option>
-      <option value="ai">AI events</option>
-      <option value="robotics">Robotics events</option>
-      <option value="vendor">Tech &amp; electronics company events</option>
-      <option value="show">Trade shows &amp; conferences</option>
-    </select>
-    <label class="sr" for="f-aud">Audience</label>
-    <select id="f-aud">
-      <option value="">Staff &amp; students</option>
-      <option value="Staff">Staff</option>
-      <option value="Students">Students</option>
+      <option value="students">Open to students</option>
+      <option value="free">Free entry</option>
+      <optgroup label="By type">
+        <option value="competition">Competitions</option>
+        <option value="exhibition">Exhibitions &amp; trade shows</option>
+        <option value="conference">Conferences &amp; training</option>
+      </optgroup>
+      <optgroup label="By topic">
+        <option value="ai">AI</option>
+        <option value="robotics">Robotics</option>
+        <option value="vendor">Tech company events</option>
+      </optgroup>
     </select>
     <label class="sr" for="f-q">Search events</label>
     <input type="search" id="f-q" placeholder="Search events, venues…">
-    <label class="check"><input type="checkbox" id="f-free"> Free only</label>
+    <button type="button" class="btn" id="f-clear" hidden>Clear filters</button>
     <button type="button" class="btn" id="xlsx-btn" title="Download the events that match your filters, for all three years shown, as an Excel file">
       <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></svg>Export to Excel</button>
   </div>
@@ -368,7 +372,7 @@ const fitOf = (e, k) => (e.fit && e.fit[k] && COURSES[k]) ? e.fit[k] : null;
 const fitList = e => Object.entries(e.fit || {}).filter(([k]) => COURSES[k]).sort((a,b) => b[1][0] - a[1][0]);
 
 let EVENTS = [], META = null, loadState = "loading";
-const state = { year: TODAY.getFullYear(), view: "year", month: TODAY.getMonth(), course: "", minFit: 1, kind: "", aud: "", free: false, q: "" };
+const state = { year: TODAY.getFullYear(), view: "year", month: TODAY.getMonth(), course: "", show: "", q: "" };
 try {
   const v = localStorage.getItem("seit-view"); if (["year","month","list"].includes(v)) state.view = v;
   const c = localStorage.getItem("seit-course"); if (c && COURSES[c]) state.course = c;
@@ -405,7 +409,12 @@ function status(e) {
   return { k: "tbc", label: "Registration not open yet", short: "Opens soon", icon: "clock", cls: "b-soon" };
 }
 const statusBadge = e => { const s = status(e); return `<span class="badge ${s.cls}">${ic(s.icon)}${s.short}</span>`; };
+const recentlyUpdated = e => e.updated && (TODAY - d(e.updated)) / 864e5 <= 21;
 function dateBadge(e) {
+  const u = recentlyUpdated(e) ? `<span class="badge b-upd" title="${esc(e.changeNote || "Details updated")}">${ic("spark")}Updated</span>` : "";
+  return u + dateBadge0(e);
+}
+function dateBadge0(e) {
   if (e.dateStatus === "estimated") return `<span class="badge b-est">Estimated date</span>`;
   if (e.dateStatus === "reported") return `<span class="badge b-est">Unconfirmed date</span>`;
   return "";
@@ -446,13 +455,17 @@ function years() {
   const now = TODAY.getFullYear();
   return [now, now + 1, now + 2];
 }
+const SHOW = {
+  students: e => (e.aud || []).includes("Students"), free: e => !!e.free,
+  competition: e => e.type === "competition", exhibition: e => e.type === "exhibition",
+  conference: e => e.type === "conference" || e.type === "training",
+  ai: e => isAI(e), robotics: e => isRobotics(e), vendor: e => isVendor(e)
+};
 function matches(e) {
   const q = state.q.trim().toLowerCase();
   const f = state.course ? fitOf(e, state.course) : null;
-  return (!state.course || (f && f[0] >= state.minFit)) &&
-    (!state.kind || (state.kind === "ai" ? isAI(e) : state.kind === "robotics" ? isRobotics(e) : (state.kind === "vendor") === isVendor(e))) &&
-    (!state.aud || (e.aud || []).includes(state.aud)) &&
-    (!state.free || e.free) &&
+  return (!state.course || f) &&
+    (!state.show || SHOW[state.show](e)) &&
     (!q || [e.name, e.venue, e.org, e.desc].join(" ").toLowerCase().includes(q));
 }
 function sortEv(a, b) {
@@ -503,6 +516,8 @@ function renderControls() {
   const grp = lvl => Object.entries(COURSES).filter(([,c]) => c.level === lvl).map(([k,c]) => `<option value="${k}"${state.course === k ? " selected" : ""}>${esc(c.name)}</option>`).join("");
   cs.innerHTML = `<option value="">All courses</option><optgroup label="Higher Nitec">${grp("Higher Nitec")}</optgroup><optgroup label="Work-Study Diploma">${grp("Work-Study Diploma")}</optgroup>`;
   cs.classList.toggle("on", !!state.course);
+  document.getElementById("f-show").classList.toggle("on", !!state.show);
+  document.getElementById("f-clear").hidden = !(state.course || state.show || state.q.trim());
 }
 function renderFbar(list) {
   const el = document.getElementById("fbar");
@@ -512,8 +527,6 @@ function renderFbar(list) {
   el.innerHTML = `<div class="fbar"><span>${ic("cap")} Showing events for <strong>${esc(c.level)} in ${esc(c.name)}</strong>, best fit first</span>
     <span class="sub">${n(3)} strong · ${n(2)} good · ${n(1)} related</span>
     <span class="grow"></span>
-    <label class="sr" for="f-fit">Minimum fit</label>
-    <select id="f-fit">${[[1,"Show all fits"],[2,"Good fit and above"],[3,"Strong fit only"]].map(([v,l]) => `<option value="${v}"${state.minFit === v ? " selected" : ""}>${l}</option>`).join("")}</select>
     <button type="button" class="btn sm" data-course="">${ic("x")}Clear course</button></div>`;
 }
 function renderSync() {
@@ -602,7 +615,7 @@ function renderList(list) {
 function render() {
   renderControls(); renderSync();
   const list = filtered();
-  renderFbar(EVENTS.filter(e => d(e.start).getFullYear() === state.year && (() => { const m = state.minFit; state.minFit = 1; const r = matches(e); state.minFit = m; return r; })()));
+  renderFbar(list);
   renderHero(list);
   let h;
   if (loadState === "unavailable" && !EVENTS.length) h = `<div class="notice"><strong>Can't load the live event list here</strong>Check your connection and reload the page.</div>`;
@@ -635,6 +648,7 @@ function fillSheet(e) {
         <div class="fact">${ic("org")}<div class="v">${esc(e.org)}</div></div>
         <div class="fact">${ic("users")}<div class="v">${esc((e.aud || []).join(" and "))}</div></div>
         <div class="fact">${ic("tag")}<div class="v">${e.free ? "Free entry" : esc(e.cost)}</div></div>
+        ${e.updated && e.changeNote ? `<div class="fact">${ic("spark")}<div class="v"><small>Updated ${esc(fmtDay(e.updated))}: ${esc(e.changeNote)}</small></div></div>` : ""}
         ${e.dateNote ? `<div class="fact">${ic("info")}<div class="v"><small>${esc(e.dateNote)}</small></div></div>` : ""}
       </div>
       <div class="regbox"><strong>${s.label}</strong>${e.regNote ? `<span class="sub">${esc(e.regNote)}</span>` : ""}
@@ -707,7 +721,7 @@ async function exportExcel() {
         "For": (e.aud || []).join(" & "), "AI event": isAI(e) ? "Yes" : "", "Robotics": isRobotics(e) ? "Yes" : "", "Big tech": isVendor(e) ? "Yes" : ""
       };
       Object.entries(COURSES).forEach(([k, c]) => { r[`${c.short} (${lvShort(c.level)})`] = fitTxt(e, k); });
-      r["Description"] = e.desc || ""; r["Event link"] = e.url || ""; r["Date source"] = (e.source && e.source.url) || "";
+      r["Last change"] = e.updated && e.changeNote ? `${e.updated}: ${e.changeNote}` : ""; r["Description"] = e.desc || ""; r["Event link"] = e.url || ""; r["Date source"] = (e.source && e.source.url) || "";
       return r;
     });
     const ws = X.utils.json_to_sheet(rows);
@@ -716,7 +730,7 @@ async function exportExcel() {
     if (rows.length) ws["!autofilter"] = { ref: ws["!ref"] };
     const wb = X.utils.book_new();
     X.utils.book_append_sheet(wb, ws, "Events");
-    const sel = [state.course && COURSES[state.course].short, state.kind, state.aud, state.free && "free", state.q && `"${state.q}"`].filter(Boolean);
+    const showSel = document.getElementById("f-show"); const sel = [state.course && COURSES[state.course].short, state.show && showSel.options[showSel.selectedIndex].text, state.q && `"${state.q}"`].filter(Boolean);
     const info = X.utils.aoa_to_sheet([
       ["SEIT Tech Events Calendar — ITE College East"], [],
       ["Exported", `${TODAY.getDate()} ${MON[TODAY.getMonth()]} ${TODAY.getFullYear()}`],
@@ -735,13 +749,13 @@ async function exportExcel() {
 document.getElementById("xlsx-btn").addEventListener("click", exportExcel);
 document.addEventListener("keydown", ev => { if (ev.key === "Escape" && !document.getElementById("sheet").hidden) closeSheet(); });
 document.getElementById("f-year").addEventListener("change", e => { state.year = +e.target.value; render(); });
-function setCourse(c) { state.course = c; state.minFit = 1; try { localStorage.setItem("seit-course", c); } catch (e) {} render(); }
+function setCourse(c) { state.course = c; try { localStorage.setItem("seit-course", c); } catch (e) {} render(); }
 document.getElementById("f-course").addEventListener("change", e => setCourse(e.target.value));
-document.getElementById("f-kind").addEventListener("change", e => { state.kind = e.target.value; render(); });
-document.addEventListener("change", e => { if (e.target.id === "f-fit") { state.minFit = +e.target.value; render(); } });
-document.getElementById("f-aud").addEventListener("change", e => { state.aud = e.target.value; render(); });
-document.getElementById("f-free").addEventListener("change", e => { state.free = e.target.checked; render(); });
 document.getElementById("f-q").addEventListener("input", e => { state.q = e.target.value; render(); });
+document.getElementById("f-show").addEventListener("change", e => { state.show = e.target.value; render(); });
+document.getElementById("f-clear").addEventListener("click", () => {
+  state.show = ""; state.q = ""; document.getElementById("f-show").value = ""; document.getElementById("f-q").value = ""; setCourse("");
+});
 
 render();
 
