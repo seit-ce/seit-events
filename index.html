@@ -406,7 +406,7 @@ function status(e) {
   if (endDate(e) < TODAY) return { k: "ended", label: "Event ended", short: "Ended", icon: "ended", cls: "b-ended" };
   if (e.reg === "open") return { k: "open", label: "Registration open", short: "Registration open", icon: "check", cls: "b-open" };
   if (e.reg === "interest") return { k: "interest", label: "Register your interest", short: "Register interest", icon: "check", cls: "b-open" };
-  return { k: "tbc", label: "Registration not open yet", short: "Opens soon", icon: "clock", cls: "b-soon" };
+  return { k: "tbc", label: "Registration not open yet", short: "Not open yet", icon: "clock", cls: "b-soon" };
 }
 const statusBadge = e => { const s = status(e); return `<span class="badge ${s.cls}">${ic(s.icon)}${s.short}</span>`; };
 const recentlyUpdated = e => e.updated && (TODAY - d(e.updated)) / 864e5 <= 21;
@@ -488,7 +488,7 @@ function ecard(e) {
       ${t ? `<span class="type">${ic(t.icon)}${t.label}</span>` : ""}
       <span class="t">${esc(e.name)}</span>
       <span class="venue">${ic("pin")}<span>${esc(e.venue)}</span></span>
-      <span class="row">${f ? fitBadge(f[0]) : ""}${vendorBadge(e)}${statusBadge(e)}${e.free ? `<span class="badge b-free">FREE</span>` : ""}${dateBadge(e)}</span>
+      <span class="row">${statusBadge(e)}</span>
     </span></button>`;
 }
 function regButton(e, size = "") {
@@ -556,7 +556,7 @@ function renderHero(list) {
         <div class="lbl">${ic("spark")} Next up${state.course ? ` for ${esc(COURSES[state.course].short)}` : ""} · <span class="count">${daysTo(next)}</span></div>
         <h2>${esc(next.name)}</h2>
         <div class="meta"><span>${ic("pin")}${esc(next.venue)}</span>${TYPES[next.type] ? `<span>${ic(TYPES[next.type].icon)}${TYPES[next.type].label}</span>` : ""}<span>${ic("tag")}${esc(next.cost)}</span></div>
-        <div class="row" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center">${nf ? fitBadge(nf[0]) : ""}${vendorBadge(next)}</div>
+        <div class="row" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;align-items:center">${statusBadge(next)}</div>
         <div class="acts">${regButton(next, "big")}${outlookButton(next, "big")}<button type="button" class="btn big" data-id="${esc(next.id)}">${ic("info")}Details</button></div>
       </div></div>`
     : `<div class="next"><div></div><div><div class="lbl">Next up</div><h2>No upcoming events match these filters</h2></div></div>`;
@@ -604,8 +604,8 @@ function renderList(list) {
   return `<div class="vt"><h2>All events in ${state.year}</h2><span class="sub">${list.length} events</span></div>
   <div class="tablewrap"><table><thead><tr><th>Dates</th><th>Event</th><th>${state.course ? "Fit for " + esc(COURSES[state.course].short) : "Best for"}</th><th>For</th><th>Cost</th><th>Registration</th></tr></thead><tbody>
   ${list.map(e => { const f = state.course ? fitOf(e, state.course) : null; const t = TYPES[e.type]; return `<tr data-id="${esc(e.id)}">
-    <td class="date">${fmtRange(e)}<div style="margin-top:4px">${dateBadge(e)}</div></td>
-    <td><div class="ename">${esc(e.name)} ${vendorBadge(e)}</div><div class="sub" style="display:flex;gap:10px;flex-wrap:wrap">${t ? `<span>${ic(t.icon)} ${t.label}</span>` : ""}<span>${ic("pin")} ${esc(e.venue)}</span></div></td>
+    <td class="date">${fmtRange(e)}</td>
+    <td><div class="ename">${esc(e.name)}</div><div class="sub" style="display:flex;gap:10px;flex-wrap:wrap">${t ? `<span>${ic(t.icon)} ${t.label}</span>` : ""}<span>${ic("pin")} ${esc(e.venue)}</span></div></td>
     <td style="max-width:220px">${f ? fitBadge(f[0]) : bestFor(e)}</td>
     <td>${(e.aud || []).map(a => `<span title="${a}">${ic(a === "Staff" ? "briefcase" : "cap")} ${a}</span>`).join("<br>")}</td>
     <td>${e.free ? `<span class="badge b-free">FREE</span>` : esc(e.cost)}</td>
@@ -638,7 +638,7 @@ function fillSheet(e) {
   const sheet = document.getElementById("sheet");
   sheet.style.setProperty("--k", k);
   sheet.innerHTML = `<div class="hd">${dblock(e)}<div style="flex:1;min-width:0">
-      <div style="display:flex;gap:6px;flex-wrap:wrap">${t ? `<span class="badge b-est" style="border-style:solid">${ic(t.icon)}${t.label}</span>` : ""}${vendorBadge(e)}${statusBadge(e)}${dateBadge(e)}</div>
+      <div style="display:flex;gap:6px;flex-wrap:wrap">${t ? `<span class="badge b-est" style="border-style:solid">${ic(t.icon)}${t.label}</span>` : ""}${statusBadge(e)}</div>
       <h3 id="sh-title">${esc(e.name)}</h3><div class="when">${fmtFull(e)}</div></div>
     <button type="button" class="close" id="sh-close" aria-label="Close">${ic("x")}</button></div>
     <div class="bd">
