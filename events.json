@@ -2,7 +2,7 @@
  "meta": {
   "lastChecked": "2026-12-06T12:00:00+08:00",
   "method": "Web crawl of organiser sites, venue calendars and event listings",
-  "sources": 74
+  "sources": 73
  },
  "events": [
   {
@@ -1525,41 +1525,6 @@
    "venue": "Four Points by Sheraton Singapore, Riverview",
    "id": "aies26",
    "dateNote": "Listings only (aggregators); no official organiser site found. Hosted by TESTINGMIND; focus appears to be AI testing/quality."
-  },
-  {
-   "id": "cysat27",
-   "name": "CYSAT Asia 2027",
-   "start": "2027-02-01",
-   "end": "2027-02-01",
-   "tba": true,
-   "dateStatus": "estimated",
-   "dateNote": "Listing says Feb 2027 at Sands Expo; exact dates not announced. 2026 edition was 5 Feb.",
-   "venue": "Sands Expo & Convention Centre, Singapore",
-   "org": "CYSEC",
-   "desc": "Cybersecurity conference for the space and satellite industry.",
-   "type": "conference",
-   "fit": {
-    "csf": [
-     1,
-     "'Network security', 'Security incident management'"
-    ],
-    "ssi": [
-     1,
-     "'Cybersecurity for Physical System'"
-    ]
-   },
-   "aud": [
-    "Staff"
-   ],
-   "cost": "Check site",
-   "url": "",
-   "reg": "tbc",
-   "source": {
-    "label": "New Space Economy listing",
-    "url": "https://newspaceeconomy.ca/space-event/cysat-singapore-2027/"
-   },
-   "checked": "2026-11-30",
-   "added": "2026-11-30"
   },
   {
    "id": "sans27",

@@ -77,3 +77,6 @@ Do NOT add investment/real-estate/executive deal summits (e.g. Data Center Inves
 - Never delete events, except ones that are clearly not relevant to the courses above or not held in Singapore.
 - Every event's venue must end with ", Singapore" (use "Singapore (venue to be announced)" if the venue is not yet known).
 - If nothing changed, still update `checked` on verified events and meta lastChecked.
+## Excluded events (removed by staff; do NOT add back)
+- CYSAT Asia (any year): not held in Singapore.
+- ICLR 2027: held in California, not Singapore.
