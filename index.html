@@ -280,7 +280,7 @@ footer p { margin: 0; }
     <label class="sr" for="f-q">Search events</label>
     <input type="search" id="f-q" placeholder="Search events, venues…">
     <button type="button" class="btn" id="f-clear" hidden>Clear filters</button>
-    <button type="button" class="btn" id="xlsx-btn" title="Download the events that match your filters, for all three years shown, as an Excel file">
+    <button type="button" class="btn" id="xlsx-btn" title="Download the events that match your filters as an Excel file, one tab per year">
       <svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M4 20h16"/></svg>Export to Excel</button>
   </div>
 </div>
@@ -724,12 +724,17 @@ async function exportExcel() {
       r["Last change"] = e.updated && e.changeNote ? `${e.updated}: ${e.changeNote}` : ""; r["Description"] = e.desc || ""; r["Event link"] = e.url || ""; r["Date source"] = (e.source && e.source.url) || "";
       return r;
     });
-    const ws = X.utils.json_to_sheet(rows);
-    const keys = rows.length ? Object.keys(rows[0]) : [];
-    ws["!cols"] = keys.map(k => ({ wch: ({ Event: 44, Venue: 34, Description: 60, "Event link": 40, "Date source": 40, Organiser: 26, Registration: 24, Cost: 20 })[k] || Math.max(10, k.length + 2) }));
-    if (rows.length) ws["!autofilter"] = { ref: ws["!ref"] };
+    // One tab per year (e.g. 2026, 2027, 2028), each with its own filter row.
+    const WIDTHS = { Event: 44, Venue: 34, Description: 60, "Event link": 40, "Date source": 40, Organiser: 26, Registration: 24, Cost: 20 };
     const wb = X.utils.book_new();
-    X.utils.book_append_sheet(wb, ws, "Events");
+    years().forEach(y => {
+      const yr = rows.filter(r => r.Year === y).map(({ Year, ...rest }) => rest);
+      const ws = yr.length ? X.utils.json_to_sheet(yr) : X.utils.aoa_to_sheet([["No events match the filters for " + y]]);
+      const keys = yr.length ? Object.keys(yr[0]) : [];
+      ws["!cols"] = yr.length ? keys.map(k => ({ wch: WIDTHS[k] || Math.max(10, k.length + 2) })) : [{ wch: 50 }];
+      if (yr.length) ws["!autofilter"] = { ref: ws["!ref"] };
+      X.utils.book_append_sheet(wb, ws, String(y));
+    });
     const showSel = document.getElementById("f-show"); const sel = [state.course && COURSES[state.course].short, state.show && showSel.options[showSel.selectedIndex].text, state.q && `"${state.q}"`].filter(Boolean);
     const info = X.utils.aoa_to_sheet([
       ["SEIT Tech Events Calendar — ITE College East"], [],
