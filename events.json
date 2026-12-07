@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastChecked": "2026-12-06T12:00:00+08:00",
+  "lastChecked": "2026-12-07T12:00:00+08:00",
   "method": "Web crawl of organiser sites, venue calendars and event listings",
   "sources": 72
  },
@@ -1569,7 +1569,7 @@
    "changeNote": "Registration is now open, including a free Business Pass and a Student Pass."
   },
   {
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "added": "2026-12-04",
    "free": false,
    "robotics": true,
@@ -1645,7 +1645,7 @@
     "url": "https://www.nscc.sg/portfolio/item/new-dates-supercomputingasia-2027-1-4-march-2027/"
    },
    "ai": true,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "added": "2026-11-15",
    "updated": "2026-12-06",
    "changeNote": "Register-interest form is open."
@@ -1656,7 +1656,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Free visitor registration (check site)",
    "dateStatus": "confirmed",
    "desc": "Three co-located expos on photonics, semiconductors and embedded electronics; exhibitors include Texas Instruments and STMicroelectronics.",
@@ -1714,7 +1714,7 @@
     "label": "eco-business.com",
     "url": "https://www.eco-business.com/events/southeast-asia-data-center-cooling-thermal-management-summit-2027/"
    },
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "added": "2026-11-16",
    "updated": "2026-12-06",
    "changeNote": "Two-day summit (15–16 Mar 2027); registration is open."
@@ -1725,7 +1725,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Free to enter",
    "dateStatus": "confirmed",
    "desc": "National robotics showcase; hosts the finals of the Embodied AI Challenge for manufacturing (S$88,000 prize pool, open to student teams).",
@@ -1759,7 +1759,7 @@
    "aud": [
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Check site",
    "dateStatus": "reported",
    "desc": "National capture-the-flag competition focused on digital forensics and incident response, open to university, polytechnic, JC and ITE students.",
@@ -1800,7 +1800,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Paid (visitor pass US$100, delegate US$1,299)",
    "dateStatus": "confirmed",
    "desc": "Two-day generative and agentic AI summit with keynotes, an exhibition, a start-up arena and AI awards.",
@@ -1872,7 +1872,7 @@
     "url": "https://ti.to/gitnation/ai-coding-summit-asia-2027"
    },
    "ai": true,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "added": "2026-11-16",
    "regNote": "In-person day 16 Apr 2027; online sessions to 20 Apr.",
    "updated": "2026-12-06",
@@ -1882,12 +1882,12 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Visitor pass (check site)",
-   "dateNote": "Organiser site shows both 29–30 Apr 2027 (news) and 26–28 May 2027 (page header); confirm before planning.",
+   "dateNote": "Organiser site header now shows 26-28 May 2027 at Singapore EXPO; visitor registration not open yet (pre-register form only).",
    "dateStatus": "reported",
    "desc": "Large tech exhibition on AI, cloud, data centres, cybersecurity and start-ups.",
-   "end": "2027-04-30",
+   "end": "2027-05-28",
    "fit": {
     "bis": [
      2,
@@ -1930,21 +1930,21 @@
     "label": "Showsbee listing",
     "url": "https://www.showsbee.com/fairs/72536-GITEX-ASIA-2027.html"
    },
-   "start": "2027-04-29",
+   "start": "2027-05-26",
    "type": "exhibition",
    "url": "https://gitexasia.com/",
-   "venue": "Marina Bay Sands Expo, Singapore",
+   "venue": "Singapore EXPO",
    "id": "gx27",
    "regNote": "Trade and business visitors only, 18+.",
-   "updated": "2026-12-06",
-   "changeNote": "The organiser's site gives conflicting dates (29–30 Apr vs 26–28 May 2027); visitor pre-registration is open."
+   "updated": "2026-12-07",
+   "changeNote": "Dates now shown as 26-28 May 2027 at Singapore EXPO."
   },
   {
    "aud": [
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Free",
    "dateNote": "Not announced by AWS; one sponsor listing shows 26-28 May 2027 which is ATxSG, so unreliable. Month inferred from past editions.",
    "dateStatus": "estimated",
@@ -1998,8 +1998,8 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
-   "cost": "Expo free; conference paid",
+   "checked": "2026-12-07",
+   "cost": "Free visitor/academic pass via ATxSG; Premium pass paid",
    "dateNote": "The organiser's 2027 pages don't list The AI Summit separately yet; AI content is on ATxEnterprise's AI Stage.",
    "dateStatus": "reported",
    "desc": "Enterprise AI conference and expo inside Asia Tech x Singapore.",
@@ -2025,23 +2025,25 @@
    "free": false,
    "name": "The AI Summit Singapore 2027",
    "org": "Informa Tech, part of Asia Tech x Singapore",
-   "reg": "tbc",
+   "reg": "open",
    "source": {
     "label": "asiatechxsg.com FAQ",
     "url": "https://asiatechxsg.com/faq/"
    },
    "start": "2027-05-26",
    "type": "conference",
-   "url": "https://asiatechxsg.com/aisummitsingapore/",
+   "url": "https://asiatechxsg.com/registration/",
    "venue": "Singapore EXPO (at ATxEnterprise)",
-   "id": "aisum27"
+   "id": "aisum27",
+   "updated": "2026-12-07",
+   "changeNote": "Registration is open through Asia Tech x Singapore 2027."
   },
   {
    "aud": [
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Free visitor/academic pass; Premium S$750 until 14 Feb 2027",
    "dateNote": "ATxSummit 26–27 May at Capella (by invitation); ATxEnterprise 26–28 May at Singapore EXPO Halls 3–5.",
    "dateStatus": "confirmed",
@@ -2096,7 +2098,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Usually free",
    "dateNote": "Held late June in 2026",
    "dateStatus": "estimated",
@@ -2129,21 +2131,21 @@
    "id": "ioe27"
   },
   {
-   "checked": "2026-12-04",
+   "checked": "2026-12-07",
    "added": "2026-12-04",
    "free": false,
    "robotics": true,
    "aud": [
     "Staff"
    ],
-   "reg": "tbc",
-   "cost": "Paid (industry conference)",
+   "reg": "open",
+   "cost": "Paid conference passes (full or one-day); exhibition pass available",
    "id": "sprint27",
    "name": "SPRINT Robotics World Conference 2027",
    "start": "2027-06-08",
    "end": "2027-06-10",
-   "dateStatus": "reported",
-   "venue": "Sands Expo & Convention Centre, Singapore",
+   "dateStatus": "confirmed",
+   "venue": "Marina Bay Sands Expo & Convention Centre, Singapore",
    "org": "SPRINT Robotics",
    "desc": "Industry conference and exhibition on inspection and maintenance robots, with live demonstrations.",
    "type": "exhibition",
@@ -2157,11 +2159,13 @@
      "Robotic inspection: 'Video Surveillance Technology'"
     ]
    },
-   "url": "https://conference.sprintrobotics.org/",
+   "url": "https://site.pheedloop.com/event/EVEAQMPRPEEXH/register",
    "source": {
     "label": "showsbee.com",
     "url": "https://www.showsbee.com/fairs/SPRINT-Robotics-World-Conference.html"
-   }
+   },
+   "updated": "2026-12-07",
+   "changeNote": "Registration is now open (conference and exhibition passes)."
   },
   {
    "id": "cisco27",
@@ -2201,7 +2205,7 @@
     "url": "https://www.cisco.com/site/sg/en/learn/events/cisco-connect/index.html"
    },
    "added": "2026-12-03",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "added": "2026-11-15",
@@ -2209,7 +2213,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Check site",
    "dateStatus": "confirmed",
    "desc": "Supply chain and intralogistics show with autonomous mobile robots, picking robots and vision systems.",
@@ -2247,7 +2251,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Check site",
    "dateStatus": "confirmed",
    "desc": "Industry 4.0 conference and showcase on automation, AI, robotics and smart manufacturing.",
@@ -2284,7 +2288,7 @@
    "changeNote": "Dates announced: 20–22 Jul 2027 at Marina Bay Sands; register-interest open."
   },
   {
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "added": "2026-12-04",
    "free": false,
    "robotics": true,
@@ -2327,7 +2331,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Usually free",
    "dateNote": "Held 26 Aug in 2026",
    "dateStatus": "estimated",
@@ -2369,7 +2373,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Paid (US$299; group discounts)",
    "dateNote": "Organiser says 2027 date is indicative",
    "dateStatus": "reported",
@@ -2407,7 +2411,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Usually free",
    "dateNote": "Held 16 Sep in 2026",
    "dateStatus": "estimated",
@@ -2444,7 +2448,7 @@
    "id": "dbx27"
   },
   {
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "added": "2026-12-04",
    "free": false,
    "robotics": true,
@@ -2485,8 +2489,8 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-06",
-   "cost": "Paid",
+   "checked": "2026-12-07",
+   "cost": "Paid (Pro pass US$999 early rate; regular US$1,999)",
    "dateNote": "Moved from June to September. A 36-hour hackathon runs 7–9 Sep.",
    "dateStatus": "confirmed",
    "desc": "Two-day AI conference with AI labs, start-ups and investors, plus a hackathon.",
@@ -2512,18 +2516,18 @@
    "free": false,
    "name": "SuperAI Singapore 2027",
    "org": "SuperAI",
-   "reg": "tbc",
+   "reg": "open",
    "source": {
     "label": "superai.com",
     "url": "https://www.superai.com/"
    },
    "start": "2027-09-08",
    "type": "conference",
-   "url": "https://www.superai.com/",
+   "url": "https://checkout.superai.com/events/singapore-2027",
    "venue": "Marina Bay Sands, Singapore",
    "id": "sai27",
-   "updated": "2026-12-06",
-   "changeNote": "Runs over two days, 8–9 Sep 2027."
+   "updated": "2026-12-07",
+   "changeNote": "Ticket sales are now open."
   },
   {
    "id": "awsps27",
@@ -2568,7 +2572,7 @@
    },
    "vendor": true,
    "ai": false,
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "added": "2026-11-15"
   },
   {
@@ -2577,7 +2581,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Usually free",
    "dateNote": "Held 12 Oct in 2026; was Feb in 2025",
    "dateStatus": "estimated",
@@ -2622,7 +2626,7 @@
    "id": "msai27"
   },
   {
-   "checked": "2026-12-04",
+   "checked": "2026-12-07",
    "added": "2026-12-04",
    "free": false,
    "robotics": true,
@@ -2692,7 +2696,7 @@
     "label": "Tech Week Singapore",
     "url": "https://www.singaporetechnologyweek.com/data-centre-world"
    },
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "added": "2026-11-23"
   },
   {
@@ -2700,7 +2704,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Free trade visitor registration",
    "dateStatus": "confirmed",
    "desc": "Co-located shows including Cloud & AI Infrastructure Asia, Data Centre World Asia, Cyber Security World Asia, DevOps Live and Big Data & AI World.",
@@ -2755,7 +2759,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Exhibition pass (check site)",
    "dateStatus": "confirmed",
    "desc": "Asia's cybersecurity conference and exhibition, the anchor event of SICW.",
@@ -2802,7 +2806,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Mostly by invitation",
    "dateNote": "Save-the-date on official SICW site",
    "dateStatus": "confirmed",
@@ -2844,7 +2848,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Free trade registration",
    "dateNote": "Held 10–12 Nov in 2026",
    "dateStatus": "estimated",
@@ -2884,7 +2888,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Trade pass (check site)",
    "dateNote": "2025 and 2026 editions were in November; 2027 dates not announced.",
    "dateStatus": "estimated",
@@ -2928,7 +2932,7 @@
    "name": "SWITCH 2027 (Singapore Week of Innovation and Technology)",
    "start": "2027-11-02",
    "end": "2027-11-04",
-   "dateStatus": "reported",
+   "dateStatus": "confirmed",
    "dateNote": "Organiser says details to come",
    "venue": "Sands Expo & Convention Centre, Marina Bay Sands, Singapore",
    "org": "SWITCH organisers",
@@ -2955,7 +2959,7 @@
     "label": "switchsg.org",
     "url": "https://switchsg.org/"
    },
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "added": "2026-11-23",
    "regNote": "Mailing-list sign-up only so far.",
    "updated": "2026-12-06",
@@ -2965,7 +2969,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "cost": "Paid (super early-bird S$499 until 15 Jan 2027)",
    "dateNote": "Held every November; 2027 dates not announced.",
    "dateStatus": "confirmed",
@@ -3046,7 +3050,7 @@
     "url": "https://cai.ieee.org/"
    },
    "ai": true,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "added": "2026-11-15",
    "updated": "2026-12-06",
    "changeNote": "Runs 30 Nov–2 Dec 2027 at Marina Bay Sands; registration not open yet."
@@ -3057,7 +3061,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Free visitor registration (check site)",
    "dateStatus": "estimated",
    "desc": "Three co-located expos on photonics, semiconductors and embedded electronics; exhibitors include Texas Instruments and STMicroelectronics.",
@@ -3093,7 +3097,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Visitor pass (check site)",
    "dateNote": "Usually April at Marina Bay Sands (2026: 9–10 Apr; 2027: 29–30 Apr). 2028 dates not announced.",
    "dateStatus": "estimated",
@@ -3153,7 +3157,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Check site",
    "dateStatus": "estimated",
    "desc": "Singapore's flagship tech event: ATxSummit (by invitation) plus the ATxEnterprise exhibition with CommunicAsia, BroadcastAsia, SatelliteAsia and The AI Summit.",
@@ -3206,7 +3210,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Free",
    "dateStatus": "estimated",
    "desc": "One-day cloud conference with technical sessions, an expo and certification lounges.",
@@ -3260,7 +3264,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Exhibition pass (check site)",
    "dateStatus": "estimated",
    "desc": "Asia's cybersecurity conference and exhibition, the anchor event of SICW.",
@@ -3308,7 +3312,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Mostly by invitation",
    "dateStatus": "estimated",
    "desc": "Government-led week of cybersecurity conferences, with GovWare as its exhibition.",
@@ -3349,7 +3353,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-11-30",
+   "checked": "2026-12-07",
    "cost": "Free trade visitor registration",
    "dateStatus": "estimated",
    "desc": "Five co-located shows: Cloud & AI Infrastructure Asia, DevOps Live Asia, Big Data & AI World Asia, Cyber Security World Asia and Data Centre World Asia.",
