@@ -1528,10 +1528,11 @@
   },
   {
    "aud": [
-    "Staff"
+    "Staff",
+    "Students"
    ],
-   "checked": "2026-12-03",
-   "cost": "Paid; Business Hall pass is usually free",
+   "checked": "2026-12-07",
+   "cost": "Free Business Pass; Briefings S$2,050 early rate (until 15 Jan 2027)",
    "dateNote": "Business Hall 2–3 Mar; AI Security Summit 1 Mar. Black Hat's events page still shows TBA.",
    "dateStatus": "confirmed",
    "desc": "Hands-on security trainings, research briefings, an AI Security Summit and a Business Hall.",
@@ -1550,20 +1551,22 @@
      "'Infrastructure Security'"
     ]
    },
-   "free": false,
+   "free": true,
    "name": "Black Hat Asia 2027",
    "org": "Black Hat (Informa Tech)",
-   "reg": "tbc",
-   "regNote": "Check blackhat.com/asia for registration.",
+   "reg": "open",
+   "regNote": "Free Business Pass covers the Business Hall, keynotes and Arsenal (Tue–Wed). A Student Pass is also offered. Prices exclude 9% GST.",
    "source": {
-    "label": "blackhat.com/asia",
-    "url": "https://blackhat.com/asia/"
+    "label": "blackhat.com",
+    "url": "https://blackhat.com/asia/registration.html"
    },
    "start": "2027-02-28",
    "type": "conference",
-   "url": "https://www.blackhat.com/asia/",
+   "url": "https://blackhat.com/asia/registration.html",
    "venue": "Marina Bay Sands Expo, Singapore",
-   "id": "bh27"
+   "id": "bh27",
+   "updated": "2026-12-07",
+   "changeNote": "Registration is now open, including a free Business Pass and a Student Pass."
   },
   {
    "checked": "2026-12-06",
