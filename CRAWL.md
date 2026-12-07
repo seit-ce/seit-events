@@ -95,10 +95,11 @@ Do NOT add investment/real-estate/executive deal summits (e.g. Data Center Inves
 - Google I/O Extended Singapore 2027 (GDG Singapore)
 - Snowflake World Tour Singapore 2027
 - Databricks Data + AI World Tour Singapore 2027
-- Cisco Connect Singapore 2027
 - National Robotics Competition 2027 (Science Centre Singapore)
 - World Robot Olympiad Singapore Nationals 2027 (Space Faculty)
 - ROSCon Singapore 2027 (note: ROSCon Global 2027 is in Krakow, Poland; only add a Singapore edition)
 - Pro Integration Future Asia + The Security Event Asia 2027
-- Safety & Security Asia 2027
+- Safety & Security Asia 2027 (aggregators list 9-11 Nov 2027 at Sands Expo; confirm on safetysecurityasia.com)
+- Drones & Uncrewed Asia 2027 (Montgomery Group, with Geo Connect Asia; aggregators list 17-18 Mar 2027 at Sands Expo; confirm on the organiser site)
+- IEEE Signal Processing Summit 2027 / ICIP 2027 (SPS announced 29 Nov-4 Dec 2027 in Singapore alongside CAI 2027; check 2027.ieeespsummit.org)
 - 2028 editions: Asia Photonics Expo, GITEX AI Asia, Asia Tech x Singapore, GovWare, Singapore International Cyber Week, Tech Week Singapore

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastChecked": "2026-12-07T12:00:00+08:00",
+  "lastChecked": "2026-12-07T20:00:00+08:00",
   "method": "Web crawl of organiser sites, venue calendars and event listings",
-  "sources": 60
+  "sources": 61
  },
  "events": [
   {
@@ -1884,10 +1884,10 @@
    ],
    "checked": "2026-12-07",
    "cost": "Visitor pass (check site)",
-   "dateNote": "Visitor registration not open yet (pre-register form only).",
-   "dateStatus": "confirmed",
+   "dateNote": "Organiser's newsroom and LinkedIn give 29-30 Apr 2027 at Marina Bay Sands; one listing (Showsbee) showed 26-28 May at Singapore EXPO. gitexasia.com could not be opened this run.",
+   "dateStatus": "reported",
    "desc": "Large tech exhibition on AI, cloud, data centres, cybersecurity and start-ups.",
-   "end": "2027-05-28",
+   "end": "2027-04-30",
    "fit": {
     "bis": [
      2,
@@ -1927,17 +1927,17 @@
    "org": "KAOUN International",
    "reg": "interest",
    "source": {
-    "label": "Showsbee listing",
-    "url": "https://www.showsbee.com/fairs/72536-GITEX-ASIA-2027.html"
+    "label": "gitexasia.com newsroom",
+    "url": "https://gitexasia.com/newsroom/the-new-center-of-ai-gravity"
    },
-   "start": "2027-05-26",
+   "start": "2027-04-29",
    "type": "exhibition",
    "url": "https://gitexasia.com/",
-   "venue": "Singapore EXPO",
+   "venue": "Sands Expo & Convention Centre, Marina Bay Sands, Singapore",
    "id": "gx27",
    "regNote": "Trade and business visitors only, 18+.",
    "updated": "2026-12-07",
-   "changeNote": "Dates now shown as 26-28 May 2027 at Singapore EXPO."
+   "changeNote": "Dates corrected to 29-30 Apr 2027 at Marina Bay Sands (organiser), not 26-28 May at Singapore EXPO."
   },
   {
    "added": "2026-11-15",
@@ -2076,6 +2076,54 @@
    },
    "updated": "2026-12-07",
    "changeNote": "Registration is now open (conference and exhibition passes)."
+  },
+  {
+   "id": "cisco27",
+   "name": "Cisco Connect Singapore 2027",
+   "start": "2027-06-16",
+   "end": "2027-06-16",
+   "dateStatus": "reported",
+   "dateNote": "Listed on Cisco's events page as 'Coming soon'; the page could not be opened this run.",
+   "venue": "Marina Bay Sands, Singapore",
+   "org": "Cisco",
+   "desc": "Cisco's yearly Singapore event on networking, security, AI infrastructure and collaboration.",
+   "type": "conference",
+   "fit": {
+    "isn": [
+     3,
+     "'Enterprise Networking', 'Networking Technology', 'Wireless Networking Fundamentals'"
+    ],
+    "cns": [
+     2,
+     "'Enterprise Networking', 'Infrastructure Security', 'Security Operations'"
+    ],
+    "cmo": [
+     1,
+     "Network infrastructure, cloud service operation"
+    ],
+    "dcoi": [
+     1,
+     "Network installation and configuration, network monitoring"
+    ],
+    "ssi": [
+     1,
+     "'Networking for Security System'"
+    ]
+   },
+   "aud": [
+    "Staff"
+   ],
+   "cost": "Check site",
+   "free": false,
+   "url": "https://www.cisco.com/site/sg/en/learn/events/cisco-connect/index.html",
+   "reg": "tbc",
+   "regNote": "Registration not announced yet.",
+   "source": {
+    "label": "cisco.com events",
+    "url": "https://www.cisco.com/site/us/en/learn/events/cisco-connect/index.html"
+   },
+   "vendor": true,
+   "added": "2026-12-07"
   },
   {
    "added": "2026-11-15",
