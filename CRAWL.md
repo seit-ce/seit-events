@@ -7,8 +7,9 @@ This repository is the public website (GitHub Pages) for a calendar of IT, elect
 
 ## CONFIRMED EVENTS ONLY (staff rule)
 List an upcoming event ONLY when its organiser's own website (or the official venue calendar) announces that edition in Singapore with its dates (exact days, or at least the month stated by the organiser). Never add estimated editions inferred from past years, and never list an event whose dates come only from aggregators or old editions.
+- If the organiser's own site shows conflicting dates for an edition, treat it as unconfirmed.
 - If an upcoming event in events.json can no longer be confirmed this run (the organiser page shows only an older edition, dates were withdrawn, or the event was postponed with no new date), REMOVE it from events.json, record it in the log, and add it to the "Waiting for confirmation" list at the end of this file.
-- Every run, check each event in "Waiting for confirmation". When its organiser announces the dates, add it to events.json (dateStatus "confirmed", "added" = today) and delete it from that list.
+- Every run, check each event in "Waiting for confirmation". When its organiser's own page (opened with WebFetch, not search snippets) shows the dates, add it to events.json (dateStatus "confirmed", "added" = today) and delete it from that list.
 - dateStatus "estimated" and "tba" editions must not appear for upcoming events. "reported" is allowed only when the organiser has announced the edition but its page could not be fetched this run.
 
 ## Steps
@@ -102,4 +103,6 @@ Do NOT add investment/real-estate/executive deal summits (e.g. Data Center Inves
 - Safety & Security Asia 2027 (aggregators list 9-11 Nov 2027 at Sands Expo; confirm on safetysecurityasia.com)
 - Drones & Uncrewed Asia 2027 (Montgomery Group, with Geo Connect Asia; aggregators list 17-18 Mar 2027 at Sands Expo; confirm on the organiser site)
 - IEEE Signal Processing Summit 2027 / ICIP 2027 (SPS announced 29 Nov-4 Dec 2027 in Singapore alongside CAI 2027; check 2027.ieeespsummit.org)
+- GITEX AI Asia 2027 (gitexasia.com contradicts itself: page title says 26-28 May 2027 at Singapore EXPO, newsroom says 29-30 Apr 2027 at Marina Bay Sands; add back only when the organiser shows one set of dates)
+- Cisco Connect Singapore 2027 (the cisco.com Singapore page still shows the 2026 event; search snippets saying 'coming soon' are not enough)
 - 2028 editions: Asia Photonics Expo, GITEX AI Asia, Asia Tech x Singapore, GovWare, Singapore International Cyber Week, Tech Week Singapore

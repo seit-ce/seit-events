@@ -743,7 +743,7 @@ async function exportExcel() {
       ["Exported", `${TODAY.getDate()} ${MON[TODAY.getMonth()]} ${TODAY.getFullYear()}`],
       ["Last web check", META && META.lastChecked ? META.lastChecked.slice(0, 10) : ""],
       ["Events", rows.length], ["Years", `${first} to ${first + 2}`], ["Filters", sel.length ? sel.join(", ") : "None (all events)"],
-      ["Website", "https://vonydh.github.io/seit-events/"], [],
+      ["Website", "https://seit-ce.github.io/seit-events/"], [],
       ["Always confirm dates, eligibility and fees on the organiser's site before registering."]
     ]);
     info["!cols"] = [{ wch: 16 }, { wch: 60 }];
