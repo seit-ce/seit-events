@@ -623,7 +623,9 @@ function render() {
   else if (!EVENTS.length) h = `<div class="notice"><strong>No events yet</strong>Events appear here after the next web check.</div>`;
   else {
     h = state.view === "year" ? renderYear(list) : state.view === "month" ? renderMonth(list) : renderList(list);
-    if (!list.length) h += `<div class="notice" style="margin-top:12px">No events match these filters in ${state.year}. Try another course or year, or clear the search.</div>`;
+    if (!list.length) h += EVENTS.some(e => +e.start.slice(0, 4) === state.year || +e.end.slice(0, 4) === state.year)
+      ? `<div class="notice" style="margin-top:12px">No events match these filters in ${state.year}. Try another course or year, or clear the search.</div>`
+      : `<div class="notice" style="margin-top:12px"><strong>No ${state.year} events confirmed yet</strong>Events are added once organisers announce their dates. The calendar is checked every Monday.</div>`;
   }
   document.getElementById("view").innerHTML = h;
   if (openId) { const e = EVENTS.find(x => x.id === openId); if (e) fillSheet(e); else closeSheet(); }

@@ -2,7 +2,7 @@
  "meta": {
   "lastChecked": "2026-12-07T12:00:00+08:00",
   "method": "Web crawl of organiser sites, venue calendars and event listings",
-  "sources": 72
+  "sources": 60
  },
  "events": [
   {
@@ -1613,7 +1613,7 @@
    "start": "2027-03-01",
    "end": "2027-03-04",
    "dateStatus": "confirmed",
-   "dateNote": "Dates from an NSCC news listing; confirm on the organiser site.",
+   "dateNote": "NSCC site announces the SCA2027 dates; register-interest form open.",
    "venue": "Singapore",
    "org": "National Supercomputing Centre (NSCC) Singapore",
    "desc": "Asia's conference on high-performance computing, AI infrastructure and quantum, with an exhibition.",
@@ -1761,7 +1761,7 @@
    ],
    "checked": "2026-12-07",
    "cost": "Check site",
-   "dateStatus": "reported",
+   "dateStatus": "confirmed",
    "desc": "National capture-the-flag competition focused on digital forensics and incident response, open to university, polytechnic, JC and ITE students.",
    "end": "2027-04-10",
    "fit": {
@@ -1844,7 +1844,7 @@
    "name": "AI Coding Summit Asia 2027",
    "start": "2027-04-16",
    "end": "2027-04-16",
-   "dateStatus": "reported",
+   "dateStatus": "confirmed",
    "dateNote": "Organiser ticket page lists 16 Apr in Singapore; remote day 20 Apr",
    "venue": "38 Cleantech Loop, Singapore",
    "org": "GitNation",
@@ -1884,8 +1884,8 @@
    ],
    "checked": "2026-12-07",
    "cost": "Visitor pass (check site)",
-   "dateNote": "Organiser site header now shows 26-28 May 2027 at Singapore EXPO; visitor registration not open yet (pre-register form only).",
-   "dateStatus": "reported",
+   "dateNote": "Visitor registration not open yet (pre-register form only).",
+   "dateStatus": "confirmed",
    "desc": "Large tech exhibition on AI, cloud, data centres, cybersecurity and start-ups.",
    "end": "2027-05-28",
    "fit": {
@@ -1938,58 +1938,6 @@
    "regNote": "Trade and business visitors only, 18+.",
    "updated": "2026-12-07",
    "changeNote": "Dates now shown as 26-28 May 2027 at Singapore EXPO."
-  },
-  {
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Free",
-   "dateNote": "Not announced by AWS; one sponsor listing shows 26-28 May 2027 which is ATxSG, so unreliable. Month inferred from past editions.",
-   "dateStatus": "estimated",
-   "desc": "One-day cloud conference with technical sessions, an expo and certification lounges.",
-   "end": "2027-05-01",
-   "fit": {
-    "bis": [
-     1,
-     "'Business Analytics', 'Business Intelligence', 'Database Essentials'"
-    ],
-    "cmo": [
-     3,
-     "Cloud service operation, virtualisation, infrastructure automation, DevOps"
-    ],
-    "cns": [
-     1,
-     "'Cloud Security', 'Container Security'"
-    ],
-    "dcoi": [
-     1,
-     "Network, server and storage monitoring"
-    ],
-    "iad": [
-     2,
-     "Serverless apps: 'Server-side Development'"
-    ],
-    "isn": [
-     2,
-     "'Cloud System Administration', 'Virtualisation Fundamentals'"
-    ]
-   },
-   "free": true,
-   "name": "AWS Summit Singapore 2027",
-   "org": "Amazon Web Services",
-   "reg": "tbc",
-   "source": {
-    "label": "OpenCurious: AWS Summits 2027",
-    "url": "https://www.opencurious.com/tech-events/aws-summits-2027"
-   },
-   "start": "2027-05-01",
-   "tba": true,
-   "type": "conference",
-   "url": "https://aws.amazon.com/events/summits/singapore/",
-   "venue": "Singapore (venue to be announced)",
-   "id": "aws27"
   },
   {
    "added": "2026-11-15",
@@ -2093,44 +2041,6 @@
    "changeNote": "Registration is now open; free visitor pass available."
   },
   {
-   "added": "2026-11-15",
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Usually free",
-   "dateNote": "Held late June in 2026",
-   "dateStatus": "estimated",
-   "desc": "Community developer day after Google I/O; usually free and student-friendly.",
-   "end": "2027-06-01",
-   "fit": {
-    "cmo": [
-     1,
-     "Cloud service operation, virtualisation, infrastructure automation, DevOps"
-    ],
-    "iad": [
-     3,
-     "Android, web and Gemini APIs: 'Mobile Apps Development', 'Front-end Web Development'"
-    ]
-   },
-   "free": false,
-   "name": "Google I/O Extended Singapore 2027",
-   "org": "GDG Singapore (Google Developer Groups)",
-   "reg": "tbc",
-   "source": {
-    "label": "gdg.community.dev",
-    "url": "https://gdg.community.dev/events/details/google-gdg-singapore-presents-google-io-extended-singapore-2026/"
-   },
-   "start": "2027-06-01",
-   "tba": true,
-   "type": "conference",
-   "url": "",
-   "vendor": true,
-   "venue": "Singapore",
-   "id": "ioe27"
-  },
-  {
    "checked": "2026-12-07",
    "added": "2026-12-04",
    "free": false,
@@ -2166,46 +2076,6 @@
    },
    "updated": "2026-12-07",
    "changeNote": "Registration is now open (conference and exhibition passes)."
-  },
-  {
-   "id": "cisco27",
-   "name": "Cisco Connect Singapore 2027",
-   "start": "2027-06-16",
-   "end": "2027-06-16",
-   "dateStatus": "reported",
-   "dateNote": "Cisco's own page still shows the 2026 event; the 16 Jun 2027 date is not confirmed.",
-   "venue": "Singapore (venue TBD)",
-   "org": "Cisco",
-   "desc": "Cisco's regional customer event on networking, security and AI infrastructure.",
-   "type": "conference",
-   "fit": {
-    "cns": [
-     2,
-     "'Enterprise Networking', 'Infrastructure Security'"
-    ],
-    "isn": [
-     2,
-     "'Enterprise Networking'"
-    ],
-    "dcoi": [
-     1,
-     "network installation and configuration"
-    ]
-   },
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "cost": "Check site",
-   "url": "https://www.cisco.com/site/sg/en/learn/events/cisco-connect/index.html",
-   "reg": "tbc",
-   "vendor": true,
-   "source": {
-    "label": "Cisco",
-    "url": "https://www.cisco.com/site/sg/en/learn/events/cisco-connect/index.html"
-   },
-   "added": "2026-12-03",
-   "checked": "2026-12-07"
   },
   {
    "added": "2026-11-15",
@@ -2288,86 +2158,6 @@
    "changeNote": "Dates announced: 20–22 Jul 2027 at Marina Bay Sands; register-interest open."
   },
   {
-   "checked": "2026-12-07",
-   "added": "2026-12-04",
-   "free": false,
-   "robotics": true,
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "reg": "tbc",
-   "cost": "Check site",
-   "id": "nrc27",
-   "name": "National Robotics Competition (NRC) 2027",
-   "start": "2027-08-01",
-   "end": "2027-08-01",
-   "tba": true,
-   "dateStatus": "estimated",
-   "dateNote": "Usually held in August; registration usually closes in early July.",
-   "venue": "Science Centre Singapore and Suntec Convention Centre, Singapore",
-   "org": "Science Centre Singapore",
-   "desc": "National robotics contest with Tertiary categories for students aged 16–20 (Regular and Open).",
-   "type": "competition",
-   "fit": {
-    "ee": [
-     3,
-     "'Principles of Autonomous Robotic System', 'Autonomous System Applications', 'Microcontroller Applications'"
-    ],
-    "iad": [
-     1,
-     "Robot programming: 'Programming Essentials'"
-    ]
-   },
-   "url": "https://www.science.edu.sg/for-schools/competitions/national-robotics-competition",
-   "source": {
-    "label": "science.edu.sg",
-    "url": "https://www.science.edu.sg/for-schools/competitions/national-robotics-competition"
-   }
-  },
-  {
-   "added": "2026-11-15",
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Usually free",
-   "dateNote": "Held 26 Aug in 2026",
-   "dateStatus": "estimated",
-   "desc": "Yearly data cloud and AI event.",
-   "end": "2027-08-01",
-   "fit": {
-    "bis": [
-     3,
-     "'Business Analytics', 'Business Intelligence', 'Database Essentials'"
-    ],
-    "cmo": [
-     2,
-     "Cloud service operation, virtualisation, infrastructure automation, DevOps"
-    ],
-    "iad": [
-     1,
-     "'Fundamentals of Data'"
-    ]
-   },
-   "free": false,
-   "name": "Snowflake World Tour Singapore 2027",
-   "org": "Snowflake",
-   "reg": "tbc",
-   "source": {
-    "label": "snowflake.com",
-    "url": "https://www.snowflake.com/en/world-tour/singapore/"
-   },
-   "start": "2027-08-01",
-   "tba": true,
-   "type": "conference",
-   "url": "",
-   "vendor": true,
-   "venue": "Singapore",
-   "id": "snow27"
-  },
-  {
    "added": "2026-11-15",
    "ai": true,
    "aud": [
@@ -2404,86 +2194,6 @@
    "id": "cts27",
    "updated": "2026-12-06",
    "changeNote": "Renamed by the organiser to CACES Asia 2027; passes on sale (US$299)."
-  },
-  {
-   "added": "2026-11-15",
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Usually free",
-   "dateNote": "Held 16 Sep in 2026",
-   "dateStatus": "estimated",
-   "desc": "Yearly data and AI platform event.",
-   "end": "2027-09-01",
-   "fit": {
-    "bis": [
-     3,
-     "'Business Analytics', 'Business Intelligence', 'Database Essentials'"
-    ],
-    "cmo": [
-     2,
-     "Cloud service operation, virtualisation, infrastructure automation, DevOps"
-    ],
-    "iad": [
-     1,
-     "'Fundamentals of Data'"
-    ]
-   },
-   "free": false,
-   "name": "Databricks Data + AI World Tour Singapore 2027",
-   "org": "Databricks",
-   "reg": "tbc",
-   "source": {
-    "label": "databricks.com",
-    "url": "https://www.databricks.com/dataaisummit/worldtour?region=apac"
-   },
-   "start": "2027-09-01",
-   "tba": true,
-   "type": "conference",
-   "url": "",
-   "vendor": true,
-   "venue": "Singapore",
-   "id": "dbx27"
-  },
-  {
-   "checked": "2026-12-07",
-   "added": "2026-12-04",
-   "free": false,
-   "robotics": true,
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "reg": "tbc",
-   "cost": "Paid (per team)",
-   "id": "wro27",
-   "name": "World Robot Olympiad (WRO) Singapore Nationals 2027",
-   "start": "2027-09-01",
-   "end": "2027-09-01",
-   "tba": true,
-   "dateStatus": "estimated",
-   "dateNote": "Usually held in September; registration usually opens in March.",
-   "venue": "Singapore (venue to be announced)",
-   "org": "Space Faculty",
-   "desc": "National round of the World Robot Olympiad; Senior (age 14–19) and Future Engineers (14–22) categories suit ITE students.",
-   "type": "competition",
-   "fit": {
-    "ee": [
-     3,
-     "'Principles of Autonomous Robotic System', 'Autonomous System Applications', 'Microcontroller Applications'"
-    ],
-    "iad": [
-     1,
-     "Robot programming: 'Programming Essentials'"
-    ]
-   },
-   "url": "https://spacefaculty.asia/wro/",
-   "source": {
-    "label": "spacefaculty.asia",
-    "url": "https://spacefaculty.asia/wro/"
-   }
   },
   {
    "aud": [
@@ -2528,140 +2238,6 @@
    "id": "sai27",
    "updated": "2026-12-07",
    "changeNote": "Ticket sales are now open."
-  },
-  {
-   "id": "awsps27",
-   "name": "AWS Public Sector Day Singapore 2027",
-   "start": "2027-10-01",
-   "end": "2027-10-01",
-   "tba": true,
-   "dateStatus": "estimated",
-   "dateNote": "Past editions: 5 Oct 2023, 3 Oct 2024, 30 Sep 2025 (all Raffles City). No 2026 or 2027 date announced yet.",
-   "venue": "Raffles City Convention Centre, Singapore (past venue)",
-   "org": "Amazon Web Services and GovInsider",
-   "desc": "One-day AWS event for Singapore government, education and healthcare agencies on cloud, generative AI and digital services.",
-   "type": "conference",
-   "fit": {
-    "cmo": [
-     2,
-     "Public-sector cloud adoption: cloud service operation, cloud security"
-    ],
-    "bis": [
-     1,
-     "Digital government systems: 'Enterprise Systems Process'"
-    ],
-    "isn": [
-     1,
-     "'Cloud System Administration'"
-    ],
-    "csf": [
-     1,
-     "Cloud and data security for government: risk & compliance"
-    ]
-   },
-   "aud": [
-    "Staff"
-   ],
-   "cost": "Free (past editions)",
-   "free": false,
-   "url": "https://govinsider.asia/intl-en/event/public-sector-day-singapore",
-   "reg": "tbc",
-   "source": {
-    "label": "govinsider.asia",
-    "url": "https://govinsider.asia/intl-en/event/public-sector-day-singapore"
-   },
-   "vendor": true,
-   "ai": false,
-   "checked": "2026-12-07",
-   "added": "2026-11-15"
-  },
-  {
-   "added": "2026-11-15",
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Usually free",
-   "dateNote": "Held 12 Oct in 2026; was Feb in 2025",
-   "dateStatus": "estimated",
-   "desc": "Microsoft's yearly free AI tour stop.",
-   "end": "2027-10-01",
-   "fit": {
-    "bis": [
-     2,
-     "Copilot and Power Platform for business: 'Application Development'"
-    ],
-    "cmo": [
-     3,
-     "Azure cloud operations"
-    ],
-    "cns": [
-     1,
-     "Microsoft security: 'IT Security'"
-    ],
-    "iad": [
-     2,
-     "Building apps with AI: 'Server-side Development', 'Enterprise Solutions Development'"
-    ],
-    "isn": [
-     2,
-     "Windows Server and Azure: 'System Administration', 'Cloud System Administration'"
-    ]
-   },
-   "free": false,
-   "name": "Microsoft AI Tour Singapore 2027",
-   "org": "Microsoft",
-   "reg": "tbc",
-   "source": {
-    "label": "aitour.microsoft.com",
-    "url": "https://aitour.microsoft.com/"
-   },
-   "start": "2027-10-01",
-   "tba": true,
-   "type": "conference",
-   "url": "",
-   "vendor": true,
-   "venue": "Singapore",
-   "id": "msai27"
-  },
-  {
-   "checked": "2026-12-07",
-   "added": "2026-12-04",
-   "free": false,
-   "robotics": true,
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "reg": "tbc",
-   "cost": "Check site",
-   "id": "roscon27",
-   "name": "ROSCon Singapore 2027",
-   "start": "2027-10-01",
-   "end": "2027-10-01",
-   "tba": true,
-   "dateStatus": "estimated",
-   "dateNote": "Held in October in 2025 and 2026; 2027 not announced.",
-   "venue": "Singapore (venue to be announced)",
-   "org": "Open Robotics with National Robotics Programme",
-   "desc": "Conference for the open-source Robot Operating System (ROS) community, usually with a hackathon.",
-   "type": "conference",
-   "fit": {
-    "ee": [
-     3,
-     "'Principles of Autonomous Robotic System', 'Autonomous System Applications'"
-    ],
-    "iad": [
-     1,
-     "Programming for robots: 'Programming Essentials'"
-    ]
-   },
-   "url": "https://roscon.ros.org/",
-   "source": {
-    "label": "roscon.ros.org",
-    "url": "https://roscon.ros.org/sg/2026/"
-   }
   },
   {
    "id": "dcw27",
@@ -2843,91 +2419,6 @@
    "changeNote": "Register-interest form is open."
   },
   {
-   "added": "2026-11-15",
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Free trade registration",
-   "dateNote": "Held 10–12 Nov in 2026",
-   "dateStatus": "estimated",
-   "desc": "Pro AV and systems integration show with The Security Event Asia.",
-   "end": "2027-11-01",
-   "fit": {
-    "dcoi": [
-     1,
-     "Fire protection and building systems inspection (data centre facility modules)"
-    ],
-    "ee": [
-     2,
-     "AV and IoT integration"
-    ],
-    "ssi": [
-     3,
-     "The Security Event Asia: 'Video Surveillance System', 'Access Control System', 'Intrusion Detection System'"
-    ]
-   },
-   "free": false,
-   "name": "Pro Integration Future Asia 2027 + The Security Event Asia",
-   "org": "Nineteen Group",
-   "reg": "tbc",
-   "source": {
-    "label": "www.showsbee.com",
-    "url": "https://www.showsbee.com/fairs/44726-Pro-Integration-Future-Asia-2027.html"
-   },
-   "start": "2027-11-01",
-   "tba": true,
-   "type": "exhibition",
-   "url": "",
-   "venue": "Sands Expo & Convention Centre, Singapore",
-   "id": "pifa27"
-  },
-  {
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Trade pass (check site)",
-   "dateNote": "2025 and 2026 editions were in November; 2027 dates not announced.",
-   "dateStatus": "estimated",
-   "desc": "Security systems, surveillance, access control, fire safety and smart buildings.",
-   "end": "2027-11-01",
-   "fit": {
-    "dcoi": [
-     2,
-     "Fire protection and building systems inspection (data centre facility modules)"
-    ],
-    "ee": [
-     1,
-     "Sensors and IoT for smart buildings: 'IoT Fundamentals'"
-    ],
-    "isn": [
-     1,
-     "IP networks for security devices"
-    ],
-    "ssi": [
-     3,
-     "'Video Surveillance System', 'Access Control System', 'Intrusion Detection System'"
-    ]
-   },
-   "free": false,
-   "name": "Safety & Security Asia 2027",
-   "org": "Nineteen Group",
-   "reg": "tbc",
-   "source": {
-    "label": "Clocate listing",
-    "url": "https://www.clocate.com/safety-and-security-asia/29825/"
-   },
-   "start": "2027-11-01",
-   "tba": true,
-   "type": "exhibition",
-   "url": "",
-   "venue": "Sands Expo & Convention Centre, Singapore",
-   "id": "ssa27"
-  },
-  {
    "id": "switch27",
    "name": "SWITCH 2027 (Singapore Week of Innovation and Technology)",
    "start": "2027-11-02",
@@ -2971,7 +2462,7 @@
    ],
    "checked": "2026-12-07",
    "cost": "Paid (super early-bird S$499 until 15 Jan 2027)",
-   "dateNote": "Held every November; 2027 dates not announced.",
+   "dateNote": "Super Early Bird delegate pass S$499 until 15 Jan 2027.",
    "dateStatus": "confirmed",
    "desc": "Global fintech festival on payments, AI, digital assets and cyber resilience in finance.",
    "end": "2027-11-12",
@@ -3003,7 +2494,7 @@
    "reg": "open",
    "source": {
     "label": "fintechfestival.sg",
-    "url": "https://www.fintechfestival.sg/"
+    "url": "https://www.fintechfestival.sg/sff2027-super-early-bird"
    },
    "start": "2027-11-10",
    "type": "conference",
@@ -3019,7 +2510,7 @@
    "start": "2027-11-30",
    "end": "2027-12-02",
    "dateStatus": "confirmed",
-   "dateNote": "From a conference calendar listing; confirm on the IEEE CAI site.",
+   "dateNote": "Dates and venue on the IEEE CAI 2027 site.",
    "venue": "Marina Bay Sands, Singapore",
    "org": "IEEE",
    "desc": "IEEE conference on applied AI across industries, with papers, tutorials and an industry track.",
@@ -3047,363 +2538,13 @@
    "reg": "tbc",
    "source": {
     "label": "cai.ieee.org",
-    "url": "https://cai.ieee.org/"
+    "url": "https://cai.ieee.org/2027/"
    },
    "ai": true,
    "checked": "2026-12-07",
    "added": "2026-11-15",
    "updated": "2026-12-06",
    "changeNote": "Runs 30 Nov–2 Dec 2027 at Marina Bay Sands; registration not open yet."
-  },
-  {
-   "added": "2026-11-15",
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Free visitor registration (check site)",
-   "dateStatus": "estimated",
-   "desc": "Three co-located expos on photonics, semiconductors and embedded electronics; exhibitors include Texas Instruments and STMicroelectronics.",
-   "end": "2028-03-01",
-   "fit": {
-    "ee": [
-     3,
-     "Embedded electronics: 'Microcontroller Applications', 'Sensors & Actuators', 'Digital Applications'"
-    ],
-    "ssi": [
-     1,
-     "Sensors and imaging for security devices"
-    ]
-   },
-   "free": false,
-   "name": "Asia Photonics Expo + Asia Semiconductor Expo 2028",
-   "org": "Asia Photonics Expo (APE)",
-   "reg": "tbc",
-   "source": {
-    "label": "showsbee.com",
-    "url": "https://www.showsbee.com/fairs/106313-Asia-Photonics-Expo-2028.html"
-   },
-   "start": "2028-03-01",
-   "type": "exhibition",
-   "url": "https://www.asiaphotonicsexpo.com/",
-   "venue": "Sands Expo & Convention Centre, Singapore",
-   "id": "ape28",
-   "dateNote": "Held Feb 2026 and 3–5 Mar 2027; 2028 dates not announced.",
-   "tba": true
-  },
-  {
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Visitor pass (check site)",
-   "dateNote": "Usually April at Marina Bay Sands (2026: 9–10 Apr; 2027: 29–30 Apr). 2028 dates not announced.",
-   "dateStatus": "estimated",
-   "desc": "Large tech exhibition on AI, cloud, data centres, cybersecurity and start-ups.",
-   "end": "2028-04-01",
-   "fit": {
-    "bis": [
-     2,
-     "'Application Development' with AI for business"
-    ],
-    "cmo": [
-     2,
-     "Cloud service operation, virtualisation, infrastructure automation, DevOps"
-    ],
-    "cns": [
-     2,
-     "'Security Operations', 'Security Vulnerability Testing', 'IT Security'"
-    ],
-    "csf": [
-     1,
-     "Cyber forensics, security incident management, security assessment & testing"
-    ],
-    "dcoi": [
-     2,
-     "Data centre power, cooling, fire protection and server/storage monitoring"
-    ],
-    "ee": [
-     1,
-     "AI & Automation: 'AI Applications', 'Autonomous System Applications'"
-    ],
-    "iad": [
-     3,
-     "Building apps with AI: 'Server-side Development', 'Enterprise Solutions Development'"
-    ],
-    "isn": [
-     1,
-     "'Cloud System Administration', 'Virtualisation Fundamentals'"
-    ]
-   },
-   "free": false,
-   "name": "GITEX AI Asia 2028",
-   "org": "KAOUN International",
-   "reg": "tbc",
-   "source": {
-    "label": "showsbee.com",
-    "url": "https://www.showsbee.com/fairs/106967-GITEX-ASIA-2028.html"
-   },
-   "start": "2028-04-01",
-   "type": "exhibition",
-   "url": "https://gitexasia.com/",
-   "venue": "Marina Bay Sands Expo, Singapore",
-   "id": "gx28",
-   "added": "2026-11-15",
-   "tba": true
-  },
-  {
-   "aud": [
-    "Staff"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Check site",
-   "dateStatus": "estimated",
-   "desc": "Singapore's flagship tech event: ATxSummit (by invitation) plus the ATxEnterprise exhibition with CommunicAsia, BroadcastAsia, SatelliteAsia and The AI Summit.",
-   "end": "2028-05-01",
-   "fit": {
-    "bis": [
-     2,
-     "'Application Development' with AI for business"
-    ],
-    "cmo": [
-     1,
-     "Cloud service operation, virtualisation, infrastructure automation, DevOps"
-    ],
-    "cns": [
-     1,
-     "'Security Operations', 'Security Vulnerability Testing', 'IT Security'"
-    ],
-    "ee": [
-     2,
-     "CommunicAsia: 'Wireless Communications', 'IoT Fundamentals'"
-    ],
-    "iad": [
-     2,
-     "Building apps with AI: 'Server-side Development', 'Enterprise Solutions Development'"
-    ],
-    "isn": [
-     2,
-     "'Enterprise Networking', 'Wireless Networking Fundamentals'"
-    ]
-   },
-   "free": false,
-   "name": "Asia Tech x Singapore 2028",
-   "org": "IMDA and Informa",
-   "reg": "tbc",
-   "source": {
-    "label": "asiatechxsg.com",
-    "url": "https://asiatechxsg.com/"
-   },
-   "start": "2028-05-01",
-   "type": "exhibition",
-   "url": "https://asiatechxsg.com/",
-   "venue": "Singapore EXPO (ATxEnterprise)",
-   "id": "atx28",
-   "dateNote": "Held late May each year; 2028 dates not announced.",
-   "added": "2026-11-15",
-   "tba": true
-  },
-  {
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Free",
-   "dateStatus": "estimated",
-   "desc": "One-day cloud conference with technical sessions, an expo and certification lounges.",
-   "end": "2028-05-01",
-   "fit": {
-    "bis": [
-     1,
-     "'Business Analytics', 'Business Intelligence', 'Database Essentials'"
-    ],
-    "cmo": [
-     3,
-     "Cloud service operation, virtualisation, infrastructure automation, DevOps"
-    ],
-    "cns": [
-     1,
-     "'Cloud Security', 'Container Security'"
-    ],
-    "dcoi": [
-     1,
-     "Network, server and storage monitoring"
-    ],
-    "iad": [
-     2,
-     "Serverless apps: 'Server-side Development'"
-    ],
-    "isn": [
-     2,
-     "'Cloud System Administration', 'Virtualisation Fundamentals'"
-    ]
-   },
-   "free": true,
-   "name": "AWS Summit Singapore 2028",
-   "org": "Amazon Web Services",
-   "reg": "tbc",
-   "source": {
-    "label": "aws.amazon.com",
-    "url": "https://aws.amazon.com/summits/singapore"
-   },
-   "start": "2028-05-01",
-   "type": "conference",
-   "url": "https://aws.amazon.com/events/summits/singapore/",
-   "vendor": true,
-   "venue": "Sands Expo & Convention Centre, Singapore",
-   "id": "aws28",
-   "dateNote": "Usually May (6 May 2026); 2028 date not announced.",
-   "added": "2026-11-15",
-   "tba": true
-  },
-  {
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Exhibition pass (check site)",
-   "dateStatus": "estimated",
-   "desc": "Asia's cybersecurity conference and exhibition, the anchor event of SICW.",
-   "end": "2028-10-01",
-   "fit": {
-    "cmo": [
-     1,
-     "Cloud security and cloud operations"
-    ],
-    "cns": [
-     3,
-     "'Security Operations', 'Security Vulnerability Testing', 'IT Security'"
-    ],
-    "csf": [
-     3,
-     "Cyber forensics, security incident management, security assessment & testing"
-    ],
-    "isn": [
-     2,
-     "'Infrastructure Security'"
-    ],
-    "ssi": [
-     2,
-     "OT and physical security: 'Cybersecurity for Physical System'"
-    ]
-   },
-   "free": false,
-   "name": "GovWare Conference & Exhibition 2028",
-   "org": "Sphere Exhibits",
-   "reg": "tbc",
-   "source": {
-    "label": "sicw.gov.sg",
-    "url": "https://www.sicw.gov.sg/"
-   },
-   "start": "2028-10-01",
-   "type": "exhibition",
-   "url": "https://www.govware.sg/",
-   "venue": "Sands Expo & Convention Centre, Singapore",
-   "id": "gw28",
-   "dateNote": "Runs with Singapore International Cyber Week each October; 2028 dates not announced.",
-   "added": "2026-11-15",
-   "tba": true
-  },
-  {
-   "aud": [
-    "Staff"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Mostly by invitation",
-   "dateStatus": "estimated",
-   "desc": "Government-led week of cybersecurity conferences, with GovWare as its exhibition.",
-   "end": "2028-10-01",
-   "fit": {
-    "cns": [
-     3,
-     "'Security Operations', 'Security Vulnerability Testing', 'IT Security'"
-    ],
-    "csf": [
-     3,
-     "Risk & compliance, security incident management"
-    ],
-    "ssi": [
-     1,
-     "'Cybersecurity for Physical System'"
-    ]
-   },
-   "free": false,
-   "name": "Singapore International Cyber Week 2028",
-   "org": "Cyber Security Agency of Singapore",
-   "reg": "tbc",
-   "source": {
-    "label": "sicw.gov.sg",
-    "url": "https://www.sicw.gov.sg/"
-   },
-   "start": "2028-10-01",
-   "type": "conference",
-   "url": "https://www.sicw.gov.sg/",
-   "venue": "Sands Expo & Convention Centre and other venues, Singapore",
-   "id": "sicw28",
-   "dateNote": "Held every October; 2028 dates not announced.",
-   "added": "2026-11-15",
-   "tba": true
-  },
-  {
-   "aud": [
-    "Staff",
-    "Students"
-   ],
-   "checked": "2026-12-07",
-   "cost": "Free trade visitor registration",
-   "dateStatus": "estimated",
-   "desc": "Five co-located shows: Cloud & AI Infrastructure Asia, DevOps Live Asia, Big Data & AI World Asia, Cyber Security World Asia and Data Centre World Asia.",
-   "end": "2028-10-01",
-   "fit": {
-    "bis": [
-     2,
-     "Big Data & AI World: 'Business Analytics'"
-    ],
-    "cmo": [
-     3,
-     "Cloud & AI Infrastructure Asia, DevOps Live: cloud operations and DevOps"
-    ],
-    "cns": [
-     3,
-     "Cyber Security World Asia: 'Security Operations', 'IT Security'"
-    ],
-    "csf": [
-     2,
-     "Cyber forensics, security incident management, security assessment & testing"
-    ],
-    "dcoi": [
-     3,
-     "Data Centre World Asia: power, cooling and facility operations"
-    ],
-    "iad": [
-     2,
-     "DevOps Live: 'Software Development Practices'"
-    ],
-    "isn": [
-     2,
-     "'Cloud System Administration', 'Virtualisation Fundamentals'"
-    ]
-   },
-   "free": true,
-   "name": "Tech Week Singapore 2028",
-   "org": "CloserStill Media",
-   "reg": "tbc",
-   "source": {
-    "label": "singaporetechnologyweek.com",
-    "url": "https://www.singaporetechnologyweek.com/"
-   },
-   "start": "2028-10-01",
-   "type": "exhibition",
-   "url": "https://www.singaporetechnologyweek.com/",
-   "venue": "Sands Expo & Convention Centre, Singapore",
-   "id": "tw28",
-   "dateNote": "Held Sep/Oct each year (13–14 Oct 2027); 2028 dates not announced.",
-   "added": "2026-11-15",
-   "tba": true
   }
  ]
 }
