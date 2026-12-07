@@ -269,7 +269,7 @@ footer p { margin: 0; }
       <optgroup label="By type">
         <option value="competition">Competitions</option>
         <option value="exhibition">Exhibitions &amp; trade shows</option>
-        <option value="conference">Conferences &amp; training</option>
+        <option value="conference">Conferences</option>
       </optgroup>
       <optgroup label="By topic">
         <option value="ai">AI</option>
@@ -458,7 +458,7 @@ function years() {
 const SHOW = {
   students: e => (e.aud || []).includes("Students"), free: e => !!e.free,
   competition: e => e.type === "competition", exhibition: e => e.type === "exhibition",
-  conference: e => e.type === "conference" || e.type === "training",
+  conference: e => e.type === "conference",
   ai: e => isAI(e), robotics: e => isRobotics(e), vendor: e => isVendor(e)
 };
 function matches(e) {
