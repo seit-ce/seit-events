@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastChecked": "2026-12-07T20:00:00+08:00",
+  "lastChecked": "2026-12-15T17:00:00+08:00",
   "method": "Web crawl of organiser sites, venue calendars and event listings",
-  "sources": 59
+  "sources": 60
  },
  "events": [
   {
@@ -1531,7 +1531,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "cost": "Free Business Pass; Briefings S$2,050 early rate (until 15 Jan 2027)",
    "dateNote": "Business Hall 2–3 Mar; AI Security Summit 1 Mar. Black Hat's events page still shows TBA.",
    "dateStatus": "confirmed",
@@ -1569,7 +1569,7 @@
    "changeNote": "Registration is now open, including a free Business Pass and a Student Pass."
   },
   {
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "added": "2026-12-04",
    "free": false,
    "robotics": true,
@@ -1578,7 +1578,7 @@
     "Students"
    ],
    "reg": "open",
-   "cost": "Check site",
+   "cost": "Paid per team (20% early bird until 15 Jan 2027)",
    "id": "safmc27",
    "name": "Singapore Amazing Flying Machine Competition (SAFMC) 2027",
    "start": "2027-03-01",
@@ -1689,6 +1689,47 @@
    "changeNote": "Runs 3–5 Mar 2027; visitor pre-registration is online."
   },
   {
+   "id": "dcsg27",
+   "name": "DEF CON Singapore 2 (2027)",
+   "start": "2027-03-04",
+   "end": "2027-03-06",
+   "dateStatus": "confirmed",
+   "dateNote": "Training on 5-6 Mar. Follows Black Hat Asia at the same venue.",
+   "venue": "Marina Bay Sands, Singapore",
+   "org": "DEF CON",
+   "desc": "Singapore edition of the DEF CON hacking conference.",
+   "type": "conference",
+   "fit": {
+    "cns": [
+     3,
+     "'Security Vulnerability Testing', 'Security Operations', 'IT Security'"
+    ],
+    "csf": [
+     3,
+     "Security assessment & testing, cyber forensics, security operations"
+    ],
+    "isn": [
+     1,
+     "'Infrastructure Security'"
+    ]
+   },
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "cost": "S$440 early rate until 15 Jan 2027 (then S$495); Singapore students S$340 with a school email",
+   "free": false,
+   "url": "https://sg.shop.defcon.org/products/def-con-singapore-2",
+   "reg": "open",
+   "regNote": "Student discount needs a school-issued @*.edu.sg email; one ticket per student.",
+   "source": {
+    "label": "defcon.org",
+    "url": "https://defcon.org/html/defcon-singapore-2/dc-singapore-2-index.html"
+   },
+   "checked": "2026-12-15",
+   "added": "2026-12-15"
+  },
+  {
    "id": "dccool27",
    "name": "Southeast Asia Data Center Cooling & Thermal Management Summit 2027",
    "start": "2027-03-15",
@@ -1797,11 +1838,10 @@
    "added": "2026-11-15",
    "ai": true,
    "aud": [
-    "Staff",
-    "Students"
+    "Staff"
    ],
-   "checked": "2026-12-07",
-   "cost": "Paid (visitor pass US$100, delegate US$1,299)",
+   "checked": "2026-12-15",
+   "cost": "Paid (visitor pass US$399, delegate US$1,299; early rates)",
    "dateStatus": "confirmed",
    "desc": "Two-day generative and agentic AI summit with keynotes, an exhibition, a start-up arena and AI awards.",
    "end": "2027-04-16",
@@ -1836,8 +1876,9 @@
    "url": "https://genaixworld.com/register",
    "venue": "M Hotel Singapore, Anson Road, Singapore",
    "id": "genaix27",
-   "updated": "2026-12-06",
-   "changeNote": "Registration is open (passes from US$100)."
+   "updated": "2026-12-15",
+   "changeNote": "Visitor pass is now US$399 (was US$100).",
+   "regNote": "Visitor pass about S$520, so listed for staff."
   },
   {
    "id": "aicsa27",
@@ -2102,10 +2143,9 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-15",
    "cost": "Paid (US$299; group discounts)",
-   "dateNote": "Organiser says 2027 date is indicative",
-   "dateStatus": "reported",
+   "dateStatus": "confirmed",
    "desc": "Summit on conversational AI, chatbots and AI for customer experience.",
    "end": "2027-08-20",
    "fit": {
@@ -2132,7 +2172,8 @@
    "venue": "Singapore (venue to be announced)",
    "id": "cts27",
    "updated": "2026-12-06",
-   "changeNote": "Renamed by the organiser to CACES Asia 2027; passes on sale (US$299)."
+   "changeNote": "Renamed by the organiser to CACES Asia 2027; passes on sale (US$299).",
+   "regNote": "Organiser ticket page confirms 20 Aug 2027."
   },
   {
    "aud": [

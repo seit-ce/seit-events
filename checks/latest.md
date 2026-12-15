@@ -65,3 +65,14 @@ Nothing can be added back without WebFetch. All items stay.
 ## Searches run (4)
 SAFMC 2027; Conversational Tech Summit Asia 2027; GENAIX 2027 registration; DEF CON Singapore 2027.
 With fetching blocked no field could be changed, so the run did a short check on the open human-check items only.
+
+
+## Manual browser check – 2026-12-15 (staff, in-app browser)
+Pages opened directly because the cloud run is blocked by its network policy:
+| id | page opened | finding | change |
+|---|---|---|---|
+| bh27 | blackhat.com/asia/registration.html | Early rate until Fri 15 Jan 2027; Business Pass and Student Pass offered | no change (15 Jan is correct) |
+| safmc27 | safmc.com.sg | SAFMC 2027 registration open; 20% early bird until 15 Jan 2027 5pm; closes 12 Feb 2027 5pm | cost text updated |
+| genaix27 | genaixworld.com/register | 15-16 Apr 2027; Visitor US$399, Delegate US$1,299 (early) | cost updated; audience Staff only |
+| cts27 | conversationaltechsummitasia.com/singapore/tickets | CACES Singapore 2027 on 20 Aug 2027, tickets on sale | dateStatus confirmed |
+| dcsg27 (new) | defcon.org DEF CON Singapore 2 page; sg.shop.defcon.org | 4-6 Mar 2027, Marina Bay Sands; registration open; S$440 early / S$340 SG students | added |
