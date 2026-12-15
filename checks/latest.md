@@ -1,75 +1,62 @@
-# Verification log – 2026-12-15 (scheduled run, Tue 16:45 SGT)
+# Verification log – 2026-12-15 (scheduled run on the local PC, ~16:50 SGT)
 
-**This run could not open any organiser pages, so events.json was not changed.** Fifth blocked run in a row (2026-12-07, 2026-12-14, 2026-12-15 early run, 2026-12-15 16:44 run, and this one).
-- WebFetch failed with `getaddrinfo ENOTFOUND` for www.blackhat.com, www.asiatechxsg.com and www.safmc.com.sg (the tool says these hosts are outside the session's allowed network domains).
-- Direct `curl` through the agent proxy was refused (HTTP 403 "this session's network settings don't allow this host") for www.gitexasia.com.
-- The run rules say "If WebFetch cannot open pages, change nothing except the log". So events.json, meta.lastChecked, every `checked` date and the CRAWL.md watch list stay as they are. The `checked` = 2026-12-15 values on bh27, safmc27, dcsg27, genaix27 and cts27 come from the staff manual browser check earlier today (section below), not from this run.
+Organiser pages were opened with WebFetch. Where WebFetch failed (403, 429, connection reset, or pages built with JavaScript), the page was opened read-only in the built-in browser ("browser" below). This run opened every upcoming event's organiser page, so `checked` = 2026-12-15 on all 29 upcoming events.
 
-**Fix:** in the claude.ai/code environment settings for this routine, set network access to Full (or allow-list the organiser domains), then re-run.
+## Upcoming events (24 existing + 5 added)
 
-## Upcoming events (24)
-
-The "Dates / registration" columns show the values in events.json. This run did NOT verify them.
-
-| id | URL(s) opened with WebFetch | Dates (events.json) | Registration (events.json) | Change | Notes |
-|---|---|---|---|---|---|
-| bh27 | none (page failed: network policy) | 2027-02-28 – 2027-03-03 (unchanged) | open (unchanged) | no change | checked=2026-12-15 (not changed by this run). |
-| safmc27 | none (page failed: network policy) | 2027-03-01 – 2027-03-01 (unchanged) | open (unchanged) | no change | checked=2026-12-15 (not changed by this run). |
-| sca27 | none (page failed: network policy) | 2027-03-01 – 2027-03-04 (unchanged) | interest (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| ape27 | none (page failed: network policy) | 2027-03-03 – 2027-03-05 (unchanged) | open (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| dcsg27 | none (page failed: network policy) | 2027-03-04 – 2027-03-06 (unchanged) | open (unchanged) | no change | checked=2026-12-15 (not changed by this run). |
-| dccool27 | none (page failed: network policy) | 2027-03-15 – 2027-03-16 (unchanged) | open (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| robosg27 | none (page failed: network policy) | 2027-03-20 – 2027-03-20 (unchanged) | interest (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| spark27 | none (page failed: network policy) | 2027-04-10 – 2027-04-10 (unchanged) | interest (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| genaix27 | none (page failed: network policy) | 2027-04-15 – 2027-04-16 (unchanged) | open (unchanged) | no change | checked=2026-12-15 (not changed by this run). |
-| aicsa27 | none (page failed: network policy) | 2027-04-16 – 2027-04-16 (unchanged) | open (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| aisum27 | none (page failed: network policy) | 2027-05-26 – 2027-05-28 (unchanged) | open (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| atx27 | none (page failed: network policy) | 2027-05-26 – 2027-05-28 (unchanged) | open (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| sprint27 | none (page failed: network policy) | 2027-06-08 – 2027-06-10 (unchanged) | open (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| cemat27 | none (page failed: network policy) | 2027-07-20 – 2027-07-22 (unchanged) | interest (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| itap27 | none (page failed: network policy) | 2027-07-20 – 2027-07-22 (unchanged) | interest (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| cts27 | none (page failed: network policy) | 2027-08-20 – 2027-08-20 (unchanged) | open (unchanged) | no change | checked=2026-12-15 (not changed by this run). |
-| sai27 | none (page failed: network policy) | 2027-09-08 – 2027-09-09 (unchanged) | open (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| dcw27 | none (page failed: network policy) | 2027-10-13 – 2027-10-14 (unchanged) | interest (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| tw27 | none (page failed: network policy) | 2027-10-13 – 2027-10-14 (unchanged) | interest (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| gw27 | none (page failed: network policy) | 2027-10-25 – 2027-10-27 (unchanged) | interest (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| sicw27 | none (page failed: network policy) | 2027-10-25 – 2027-10-27 (unchanged) | interest (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| switch27 | none (page failed: network policy) | 2027-11-02 – 2027-11-04 (unchanged) | tbc (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| sff27 | none (page failed: network policy) | 2027-11-10 – 2027-11-12 (unchanged) | open (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
-| cai27 | none (page failed: network policy) | 2027-11-30 – 2027-12-02 (unchanged) | tbc (unchanged) | no change | checked=2026-12-07 (not changed by this run). |
+| id | URL(s) opened | Dates seen | Registration seen | Change |
+|---|---|---|---|---|
+| bh27 | blackhat.com/asia/registration.html (WebFetch 403 → browser) | 28 Feb–3 Mar 2027, Singapore | open; early rate to 15 Jan 2027; Briefings S$2,050, Summit S$699 | no change |
+| safmc27 | safmc.com.sg/registration/ | not on this page (kept) | open; 20% early bird to 15 Jan 2027 5pm; team fees S$20–50 | no change |
+| sca27 | nscc.sg new-dates SCA2027 page | 1–4 Mar 2027, Singapore | register-interest form only | no change |
+| ape27 | asiaphotonicsexpo.com; reg.asiaphotonicsexpo.com (browser) | 3–5 Mar 2027, Sands Expo | open: live visitor pre-registration form (email + OTP) | regNote wording only |
+| dcsg27 | defcon.org DC Singapore 2 page; sg.shop.defcon.org product page (WebFetch reset/429 → browser) | 4–6 Mar 2027, Marina Bay Sands | open ("Ticket sales is LIVE"); pre-registration ends 1 Mar 2027 11pm | no change |
+| dccool27 | ecv-events.com/SEADCC2027 (JS page → browser) | 15–16 Mar 2027, Singapore | Register Now buttons | no change |
+| robosg27 | a-star.edu.sg press release; nrp.gov.sg/SGEAIchallenge | finals 20 Mar 2027 at RoboSG! 2027 | NRP page: register-interest form, deadline and venue not yet announced (A*STAR release says registration open to 31 Dec 2026) | no change (kept "interest" per NRP page) |
+| spark27 | sans.org Spark CTF register-interest page | 10 Apr 2027 | register-interest only | no change |
+| genaix27 | genaixworld.com; genaixworld.com/register | 15–16 Apr 2027, M Hotel Singapore | open; Visitor $399, Delegate $1,299 | no change |
+| aicsa27 | ti.to/gitnation/ai-coding-summit-asia-2027 (browser) | 16 Apr 2027 in person (remote 20 Apr) | open; early bird S$450 SOLD OUT; regular S$550; team S$468 | cost/regNote updated; changeNote added |
+| aisum27 | asiatechxsg.com/registration/, /faq/ | ATxEnterprise 26–28 May 2027, Singapore EXPO | open; free Visitor and Academic passes | no change (dateStatus stays reported) |
+| atx27 | asiatechxsg.com/registration/, /faq/ | 26–28 May 2027 (ATxSummit 26–27 May, Capella) | open; free Visitor/Academic; Premium S$750 to 14 Feb 2027 | no change |
+| sprint27 | site.pheedloop.com register page (JS → browser) | 8–10 Jun 2027, Marina Bay Sands | open: Conference Full / One-Day / Exhibition Pass | no change |
+| cemat27 | cematseasia.com; /2027-register-interest | 20–22 Jul 2027, Marina Bay Sands | register-interest only | no change |
+| itap27 | industrial-transformation.com; /2027-pre-registration/ | 20–22 Jul 2027, Marina Bay Sands | register-interest only | no change |
+| cts27 | conversationaltechsummitasia.com/singapore/tickets | 20 Aug 2027 | open; Event Pass US$299 | no change |
+| sai27 | superai.com; checkout.superai.com (WebFetch 429 → browser) | 8–9 Sep 2027, Marina Bay Sands | open; Pro US$999 (reg. US$1,999) | no change |
+| dcw27 | singaporetechnologyweek.com/data-centre-world | 13–14 Oct 2027, Marina Bay Sands | register-interest only | dateStatus reported → confirmed; source updated |
+| tw27 | singaporetechnologyweek.com/tws-ryi27-attribution; /welcome/venue-travel-faqs | 13–14 Oct 2027, Sands Expo | register-interest only | no change |
+| gw27 | govware.sg | 25–27 Oct 2027, Sands Expo | register-interest only | no change |
+| sicw27 | sicw.gov.sg | 25–27 Oct 2027 | register-interest only | no change |
+| switch27 | switchsg.org | 2–4 Nov 2027, Marina Bay Sands | mailing list only | no change |
+| sff27 | fintechfestival.sg/sff2027-super-early-bird | 10–12 Nov 2027 | open; Delegate S$499 to 15 Jan 2027 | no change |
+| cai27 | cai.ieee.org/2027/ | 30 Nov–2 Dec 2027, Marina Bay Sands | alerts sign-up only | no change |
+| **cs4ca27 (new)** | apac.cs4ca.com | 6–7 Apr 2027, voco Singapore | open (Register Now / Book Your Pass) | added (Staff only: senior critical-infrastructure security audience) |
+| **rsa27 (new)** | reactsummit.asia (browser) | 15 Apr 2027 in Singapore (remote 19 Apr) | open ("Reserve a spot") | added; venue not shown on the page |
+| **pifa27 (back from watch list)** | prointegrationfuture.asia | 9–11 Nov 2027, Sands Expo | register-interest only | added |
+| **ssa27 (back from watch list)** | safetysecurityasia.com | 9–11 Nov 2027, Sands Expo | register-interest only | added (page also has a stale 2026 hours block; noted in dateNote) |
+| **spss27 (back from watch list)** | 2027.ieeespsummit.org | 29 Nov–4 Dec 2027, Marina Bay Sands | not shown (fees page 404) | added |
 
 ## Waiting for confirmation list
 
-Nothing can be added back without WebFetch, so every item stays.
+| Item | URL opened | Result |
+|---|---|---|
+| AWS Summit Singapore 2027/2028 | aws.amazon.com/events/summits/singapore/ | only 2026 (ended). Stays. |
+| AWS Public Sector Day 2027 | govinsider.asia/events | 404. Stays. |
+| Microsoft AI Tour Singapore 2027 | aitour.microsoft.com → frontiertour.microsoft.com | no listings rendered. Stays. |
+| Google I/O Extended Singapore 2027 | gdg.community.dev/gdg-singapore/ | no upcoming events. Stays. |
+| Snowflake World Tour Singapore 2027 | snowflake.com/events/world-tour/ | 404. Stays. |
+| Databricks Data + AI World Tour Singapore 2027 | databricks.com/dataaisummit/worldtour | Singapore 16 Sep 2026 ended; 2027 only virtual. Stays. |
+| National Robotics Competition 2027 | science.edu.sg NRC page | 404. Stays. |
+| WRO Singapore Nationals 2027 | wro.sg | 404. Stays. |
+| ROSCon Singapore 2027 | roscon.ros.org | bot-check page. Stays. |
+| Pro Integration Future Asia 2027 | prointegrationfuture.asia | confirmed 9–11 Nov 2027 → added (pifa27), removed from list |
+| Safety & Security Asia 2027 | safetysecurityasia.com | confirmed 9–11 Nov 2027 → added (ssa27), removed from list |
+| Drones & Uncrewed Asia 2027 | dronesuncrewedasia.com | DNS failure. Stays. |
+| IEEE SPS Summit / ICIP 2027 | 2027.ieeespsummit.org | confirmed 29 Nov–4 Dec 2027 → added (spss27), removed from list |
+| GITEX AI Asia 2027 | gitexasia.com; /newsroom | still conflicting: hero "26–28 May 2027 Marina Bay Sands", title "Singapore Expo", news flash "29–30 April 2027". Stays. |
+| Cisco Connect Singapore 2027 | cisco.com en_sg cisco-connect page | TLS error. Stays. |
+| 2028 editions | not separately checked beyond the 2027 pages above | none showed 2028 dates. Stays. |
 
-| Item | Result this run |
-|---|---|
-| AWS Summit Singapore 2027/2028 | Not checked: WebFetch blocked by network policy. Stays. |
-| AWS Public Sector Day 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| Microsoft AI Tour Singapore 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| Google I/O Extended Singapore 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| Snowflake World Tour Singapore 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| Databricks Data + AI World Tour Singapore 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| National Robotics Competition 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| World Robot Olympiad Singapore Nationals 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| ROSCon Singapore 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| Pro Integration Future Asia + The Security Event Asia 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| Safety & Security Asia 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| Drones & Uncrewed Asia 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| IEEE SPS Summit / ICIP 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| GITEX AI Asia 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| Cisco Connect Singapore 2027 | Not checked: WebFetch blocked by network policy. Stays. |
-| 2028 editions (APE, GITEX AI Asia, ATxSG, GovWare, SICW, Tech Week) | Not checked: WebFetch blocked by network policy. Stays. |
-
-## Searches run (0)
-No web searches: with organiser pages blocked, no field could be changed, so snippet searches would not alter anything.
-
-## Manual browser check – 2026-12-15 (staff, in-app browser)
-Pages opened directly because the cloud run is blocked by its network policy:
-| id | page opened | finding | change |
-|---|---|---|---|
-| bh27 | blackhat.com/asia/registration.html | Early rate until Fri 15 Jan 2027; Business Pass and Student Pass offered | no change (15 Jan is correct) |
-| safmc27 | safmc.com.sg | SAFMC 2027 registration open; 20% early bird until 15 Jan 2027 5pm; closes 12 Feb 2027 5pm | cost text updated |
-| genaix27 | genaixworld.com/register | 15-16 Apr 2027; Visitor US$399, Delegate US$1,299 (early) | cost updated; audience Staff only |
-| cts27 | conversationaltechsummitasia.com/singapore/tickets | CACES Singapore 2027 on 20 Aug 2027, tickets on sale | dateStatus confirmed |
-| dcsg27 (new) | defcon.org DEF CON Singapore 2 page; sg.shop.defcon.org | 4-6 Mar 2027, Marina Bay Sands; registration open; S$440 early / S$340 SG students | added |
+## New-event searches (8)
+Singapore tech conference 2027; cybersecurity conference 2027; AI summit 2027; robotics/drone competition 2027; data centre conference 2027; electronics/semiconductor exhibition 2027; student CTF 2027; cloud/AI developer conference 2027.
+Considered but not added: Singapore Space Summit 2027 (25–26 Feb, weak course fit); Cyber Resilience Summit Singapore 2027 and DCD>Connect APAC 2027 (organiser pages could not be read); Data Center Investment Summit (excluded type); VEX IQ nationals (primary-school level).
