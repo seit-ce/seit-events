@@ -372,7 +372,9 @@ const fitOf = (e, k) => (e.fit && e.fit[k] && COURSES[k]) ? e.fit[k] : null;
 const fitList = e => Object.entries(e.fit || {}).filter(([k]) => COURSES[k]).sort((a,b) => b[1][0] - a[1][0]);
 
 let EVENTS = [], META = null, loadState = "loading";
-const state = { year: TODAY.getFullYear(), view: "year", month: TODAY.getMonth(), course: "", show: "", q: "" };
+// Opens on 2027 by default (staff request); from 2028 on it opens on the current year.
+const DEFAULT_YEAR = Math.max(TODAY.getFullYear(), 2027);
+const state = { year: DEFAULT_YEAR, view: "year", month: DEFAULT_YEAR === TODAY.getFullYear() ? TODAY.getMonth() : 0, course: "", show: "", q: "" };
 try {
   const v = localStorage.getItem("seit-view"); if (["year","month","list"].includes(v)) state.view = v;
   const c = localStorage.getItem("seit-course"); if (c && COURSES[c]) state.course = c;
