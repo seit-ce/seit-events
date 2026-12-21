@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastChecked": "2026-12-17T17:41:23+08:00",
+  "lastChecked": "2026-12-21T11:35:00+08:00",
   "method": "Web crawl of organiser sites, venue calendars and event listings",
-  "sources": 65
+  "sources": 72
  },
  "events": [
   {
@@ -1527,11 +1527,118 @@
    "dateNote": "Listings only (aggregators); no official organiser site found. Hosted by TESTINGMIND; focus appears to be AI testing/quality."
   },
   {
+   "id": "qod27",
+   "name": "Qoder DevCon Singapore 2027",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "dateStatus": "confirmed",
+   "venue": "Marina Bay Sands Expo & Convention Centre, Singapore",
+   "org": "Qoder and Alibaba Cloud",
+   "desc": "One-day developer event on AI coding agents with hands-on labs and hackathon finals.",
+   "type": "conference",
+   "fit": {
+    "iad": [
+     3,
+     "AI-assisted coding: 'Software Development Practices', 'Programming Essentials'"
+    ],
+    "cmo": [
+     1,
+     "DevOps and cloud tools"
+    ]
+   },
    "aud": [
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-17",
+   "cost": "Check site",
+   "free": false,
+   "url": "https://luma.com/omw0f935",
+   "reg": "closed",
+   "source": {
+    "label": "luma.com (organiser page)",
+    "url": "https://luma.com/omw0f935"
+   },
+   "checked": "2026-12-21",
+   "added": "2026-12-21",
+   "vendor": true,
+   "ai": true,
+   "regNote": "The organiser page says registration is closed; contact the host for updates."
+  },
+  {
+   "id": "ios27",
+   "name": "iOS Conf SG 2027",
+   "start": "2027-01-20",
+   "end": "2027-01-22",
+   "dateStatus": "confirmed",
+   "venue": "Alliance Française, Singapore",
+   "org": "iOS Conf SG (volunteer-run)",
+   "desc": "Community conference for Apple app developers on Swift, SwiftUI and on-device AI.",
+   "type": "conference",
+   "fit": {
+    "iad": [
+     3,
+     "'Mobile Apps Development', 'Mobile Solutions Development', 'User Experience Development'"
+    ]
+   },
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "cost": "S$60 (two conference days, meals included); S$160 with workshop day",
+   "free": false,
+   "url": "https://www.iosconf.sg/tickets",
+   "reg": "open",
+   "source": {
+    "label": "iosconf.sg",
+    "url": "https://www.iosconf.sg/"
+   },
+   "checked": "2026-12-21",
+   "added": "2026-12-21",
+   "dateNote": "Workshop day 20 Jan; conference 21–22 Jan."
+  },
+  {
+   "id": "yai27",
+   "name": "YAI Singapore Youth AI Hackathon 2026/27: Demo Weekend",
+   "start": "2027-01-31",
+   "end": "2027-01-31",
+   "dateStatus": "confirmed",
+   "venue": "Singapore (venue to be announced)",
+   "org": "YCESS (Youth and Children Education Society)",
+   "desc": "Student AI hackathon for ages 7 to 24; teams of 1 to 4 build online and finalists present in person.",
+   "type": "competition",
+   "fit": {
+    "iad": [
+     2,
+     "Building AI apps and agents: 'Programming Essentials', 'Software Development Practices'"
+    ],
+    "ee": [
+     1,
+     "AI robotics and smart devices quest: 'AI Applications'"
+    ]
+   },
+   "aud": [
+    "Students"
+   ],
+   "cost": "S$68 per student (some fee-waiver places)",
+   "free": false,
+   "url": "https://yai.sg/register/",
+   "reg": "open",
+   "source": {
+    "label": "yai.sg",
+    "url": "https://yai.sg/"
+   },
+   "checked": "2026-12-21",
+   "added": "2026-12-21",
+   "ai": true,
+   "dateNote": "Projects are built and submitted online by 9 Jan 2027; finals on 31 Jan.",
+   "regNote": "Registration closes 2 Jan 2027, 11.59pm. A parent or guardian confirms for members under 21."
+  },
+  {
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "checked": "2026-12-21",
    "cost": "Free Business Pass; Briefings S$2,050 early rate (until 15 Jan 2027)",
    "dateNote": "Business Hall 2–3 Mar; AI Security Summit 1 Mar. Black Hat's events page still shows TBA.",
    "dateStatus": "confirmed",
@@ -1569,7 +1676,7 @@
    "changeNote": "Registration is now open, including a free Business Pass and a Student Pass."
   },
   {
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-12-04",
    "free": false,
    "robotics": true,
@@ -1613,8 +1720,8 @@
    "start": "2027-03-01",
    "end": "2027-03-04",
    "dateStatus": "confirmed",
-   "dateNote": "NSCC site announces the SCA2027 dates; register-interest form open.",
-   "venue": "Singapore",
+   "dateNote": "NSCC site announces the SCA2027 dates.",
+   "venue": "Singapore (venue to be announced)",
    "org": "National Supercomputing Centre (NSCC) Singapore",
    "desc": "Asia's conference on high-performance computing, AI infrastructure and quantum, with an exhibition.",
    "type": "conference",
@@ -1636,19 +1743,20 @@
     "Staff",
     "Students"
    ],
-   "cost": "Paid",
+   "cost": "Paid (student S$300; ITE and public-agency staff S$550 early bird until 31 Jan 2027, then S$700)",
    "free": false,
-   "url": "https://www.nscc.sg/",
-   "reg": "interest",
+   "url": "https://sca27.sc-asia.org/register/",
+   "reg": "open",
    "source": {
     "label": "nscc.sg",
     "url": "https://www.nscc.sg/portfolio/item/new-dates-supercomputingasia-2027-1-4-march-2027/"
    },
    "ai": true,
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-11-15",
-   "updated": "2026-12-06",
-   "changeNote": "Register-interest form is open."
+   "updated": "2026-12-21",
+   "changeNote": "Registration is now open: students S$300, ITE staff S$550 early bird until 31 Jan 2027.",
+   "regNote": "ITE staff get the member rate with a work email. Students join a waiting list and send a student ID first. Prices exclude 9% GST and a 5% platform fee."
   },
   {
    "added": "2026-11-15",
@@ -1656,7 +1764,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Free visitor registration (check site)",
    "dateStatus": "confirmed",
    "desc": "Three co-located expos on photonics, semiconductors and embedded electronics; exhibitors include Texas Instruments and STMicroelectronics.",
@@ -1726,7 +1834,7 @@
     "label": "defcon.org",
     "url": "https://defcon.org/html/defcon-singapore-2/dc-singapore-2-index.html"
    },
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-12-15"
   },
   {
@@ -1755,10 +1863,47 @@
     "label": "eco-business.com",
     "url": "https://www.eco-business.com/events/southeast-asia-data-center-cooling-thermal-management-summit-2027/"
    },
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-11-16",
    "updated": "2026-12-06",
    "changeNote": "Two-day summit (15–16 Mar 2027); registration is open."
+  },
+  {
+   "id": "dua27",
+   "name": "Drones & Uncrewed Asia 2027",
+   "start": "2027-03-17",
+   "end": "2027-03-18",
+   "dateStatus": "confirmed",
+   "venue": "Sands Expo & Convention Centre, Singapore",
+   "org": "Montgomery Group",
+   "desc": "Trade show and talks on drones and uncrewed systems, held with Geo Connect Asia.",
+   "type": "exhibition",
+   "fit": {
+    "ee": [
+     2,
+     "'Principles of Autonomous Robotic System', 'Autonomous System Applications'"
+    ],
+    "ssi": [
+     1,
+     "Drones for site surveillance: 'Video Surveillance Technology'"
+    ]
+   },
+   "aud": [
+    "Staff",
+    "Students"
+   ],
+   "cost": "Free trade visitor pass (register by 16 Mar 2027); student all-access S$350",
+   "free": true,
+   "url": "https://www.geoconnectasia.com/visit/",
+   "reg": "open",
+   "source": {
+    "label": "geoconnectasia.com",
+    "url": "https://www.geoconnectasia.com/drones-uncrewed-asia"
+   },
+   "checked": "2026-12-21",
+   "added": "2026-12-21",
+   "robotics": true,
+   "regNote": "Free pass covers the exhibition and Tech Talks. Walk-in entry is S$50."
   },
   {
    "added": "2026-11-15",
@@ -1766,7 +1911,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Free to enter",
    "dateStatus": "confirmed",
    "desc": "National robotics showcase; hosts the finals of the Embodied AI Challenge for manufacturing (S$88,000 prize pool, open to student teams).",
@@ -1794,7 +1939,8 @@
    "url": "https://www.a-star.edu.sg/news/press-releases/singapore-launches-first-national-embodied-ai-challenge-to-accelerate-real-world-robotics-deployment-in-manufacturing",
    "venue": "Singapore (venue to be announced)",
    "id": "robosg27",
-   "robotics": true
+   "robotics": true,
+   "regNote": "Challenge entries: online simulation submissions close 30 Dec 2026, 12 noon; finalists compete on 20 Mar 2027."
   },
   {
    "id": "cs4ca27",
@@ -1832,7 +1978,7 @@
     "label": "apac.cs4ca.com",
     "url": "https://apac.cs4ca.com/"
    },
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-12-15",
    "updated": "2026-12-17",
    "changeNote": "Pass prices published: end-user pass US$649 early rate until 6 Feb 2027."
@@ -1841,7 +1987,7 @@
    "aud": [
     "Students"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Check site",
    "dateStatus": "confirmed",
    "desc": "National capture-the-flag competition focused on digital forensics and incident response, open to university, polytechnic, JC and ITE students.",
@@ -1864,7 +2010,7 @@
    "name": "Spark National CTF 2027",
    "org": "SANS Institute",
    "reg": "interest",
-   "regNote": "Interest list open. Confirm ITE eligibility with SANS.",
+   "regNote": "Interest list open. The organiser says it is open to ITE students.",
    "source": {
     "label": "sans.org",
     "url": "https://www.sans.org/mlp/spark-ctf-register-interest"
@@ -1876,12 +2022,47 @@
    "id": "spark27"
   },
   {
+   "id": "apd27",
+   "name": "apidays Singapore 2027",
+   "start": "2027-04-13",
+   "end": "2027-04-14",
+   "dateStatus": "confirmed",
+   "venue": "Marina Bay Sands, Singapore",
+   "org": "apidays / FOST",
+   "desc": "Conference on APIs, data and controls for AI agents.",
+   "type": "conference",
+   "fit": {
+    "iad": [
+     3,
+     "'Server-side Development', 'Enterprise Solutions Development'"
+    ],
+    "cmo": [
+     1,
+     "API and cloud service operation, cloud security"
+    ]
+   },
+   "aud": [
+    "Staff"
+   ],
+   "cost": "Paid ($599 early bird until 31 Jan 2027)",
+   "free": false,
+   "url": "https://portal.joinfost.io/event/fost-singapore-2027/a299f344-9629-4320-bd0a-ab0688d353c1/apidays-singapore-2027",
+   "reg": "open",
+   "source": {
+    "label": "apidays.global",
+    "url": "https://www.apidays.global/events/singapore"
+   },
+   "checked": "2026-12-21",
+   "added": "2026-12-21",
+   "regNote": "Paid professional conference, so listed for staff."
+  },
+  {
    "added": "2026-11-15",
    "ai": true,
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Paid (visitor pass US$399, delegate US$1,299; early rates)",
    "dateStatus": "confirmed",
    "desc": "Two-day generative and agentic AI summit with keynotes, an exhibition, a start-up arena and AI awards.",
@@ -1950,7 +2131,7 @@
     "label": "reactsummit.asia",
     "url": "https://reactsummit.asia/"
    },
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-12-15",
    "dateNote": "In person in Singapore on 15 Apr; remote day 19 Apr.",
    "updated": "2026-12-17",
@@ -1989,65 +2170,59 @@
     "url": "https://ti.to/gitnation/ai-coding-summit-asia-2027"
    },
    "ai": true,
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-11-16",
    "regNote": "Early-bird tickets sold out. In-person day 16 Apr 2027; online sessions to 20 Apr.",
    "updated": "2026-12-15",
    "changeNote": "Early-bird tickets sold out; regular in-person ticket is S$550."
   },
   {
-   "added": "2026-11-15",
-   "ai": true,
+   "id": "sf27",
+   "name": "Salesforce World Tour Singapore 2027",
+   "start": "2027-05-25",
+   "end": "2027-05-25",
+   "dateStatus": "confirmed",
+   "venue": "Marina Bay Sands Expo & Convention Centre, Singapore",
+   "org": "Salesforce",
+   "desc": "Salesforce's yearly Singapore event on CRM, AI agents and business apps.",
+   "type": "conference",
+   "fit": {
+    "bis": [
+     3,
+     "'Enterprise Systems Process' (CRM), 'Business Intelligence'"
+    ],
+    "cmo": [
+     1,
+     "SaaS cloud operations"
+    ],
+    "iad": [
+     2,
+     "'Enterprise Solutions Development'"
+    ]
+   },
    "aud": [
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-17",
-   "cost": "Free visitor/academic pass via ATxSG; Premium pass paid",
-   "dateNote": "The organiser's 2027 pages don't list The AI Summit separately yet; AI content is on ATxEnterprise's AI Stage.",
-   "dateStatus": "reported",
-   "desc": "Enterprise AI conference and expo inside Asia Tech x Singapore.",
-   "end": "2027-05-28",
-   "fit": {
-    "bis": [
-     2,
-     "AI for business: 'Business Analytics', 'Business Intelligence'"
-    ],
-    "cmo": [
-     1,
-     "Running AI workloads in the cloud: cloud service operation"
-    ],
-    "ee": [
-     1,
-     "AI & Automation specialisation: 'AI Fundamentals', 'AI Applications'"
-    ],
-    "iad": [
-     3,
-     "Building AI apps: 'Server-side Development', 'Enterprise Solutions Development'"
-    ]
-   },
+   "cost": "Check site",
    "free": false,
-   "name": "The AI Summit Singapore 2027",
-   "org": "Informa Tech, part of Asia Tech x Singapore",
-   "reg": "open",
+   "url": "https://www.salesforce.com/events/sponsorship/singapore-tour-2027/",
+   "reg": "tbc",
    "source": {
-    "label": "asiatechxsg.com FAQ",
-    "url": "https://asiatechxsg.com/faq/"
+    "label": "salesforce.com",
+    "url": "https://www.salesforce.com/events/sponsorship/singapore-tour-2027/"
    },
-   "start": "2027-05-26",
-   "type": "conference",
-   "url": "https://asiatechxsg.com/registration/",
-   "venue": "Singapore EXPO (at ATxEnterprise)",
-   "id": "aisum27",
-   "updated": "2026-12-07",
-   "changeNote": "Registration is open through Asia Tech x Singapore 2027."
+   "checked": "2026-12-21",
+   "added": "2026-12-21",
+   "regNote": "Only the sponsor page is online so far; attendee registration is not open.",
+   "vendor": true
   },
   {
    "aud": [
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Free visitor/academic pass; Premium S$750 until 14 Feb 2027",
    "dateNote": "ATxSummit 26–27 May at Capella (by invitation); ATxEnterprise 26–28 May at Singapore EXPO Halls 3–5.",
    "dateStatus": "confirmed",
@@ -2092,12 +2267,12 @@
    "url": "https://asiatechxsg.com/registration/",
    "venue": "Singapore EXPO, Halls 3–5",
    "id": "atx27",
-   "regNote": "Free ATxEnterprise Visitor Pass (trade professionals) and free Academic Pass with a student/academic email; organiser reviews registrations.",
+   "regNote": "Free ATxEnterprise Visitor Pass and Builder Pass, and free Academic Pass with a student/academic email. Free passes do not include The AI Stage; that needs the Premium pass.",
    "updated": "2026-12-06",
    "changeNote": "Registration is now open; free visitor pass available."
   },
   {
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-12-04",
    "free": false,
    "robotics": true,
@@ -2134,12 +2309,51 @@
    "changeNote": "Registration is now open (conference and exhibition passes)."
   },
   {
+   "id": "wisec27",
+   "name": "ACM WiSec 2027 (Security and Privacy in Wireless and Mobile Networks)",
+   "start": "2027-06-29",
+   "end": "2027-07-02",
+   "dateStatus": "confirmed",
+   "venue": "Singapore (venue to be announced)",
+   "org": "ACM SIGSAC / NTU",
+   "desc": "Research conference on wireless, mobile and IoT security.",
+   "type": "conference",
+   "fit": {
+    "cns": [
+     2,
+     "'Infrastructure Security', 'IT Security'"
+    ],
+    "csf": [
+     1,
+     "Network security, system security"
+    ],
+    "ee": [
+     1,
+     "'Wireless Communications', 'IoT Fundamentals'"
+    ]
+   },
+   "aud": [
+    "Staff"
+   ],
+   "cost": "Check site",
+   "free": false,
+   "url": "https://ntu-dtc.github.io/wisec2027/",
+   "reg": "tbc",
+   "source": {
+    "label": "ACM WiSec 2027",
+    "url": "https://ntu-dtc.github.io/wisec2027/"
+   },
+   "checked": "2026-12-21",
+   "added": "2026-12-21",
+   "regNote": "Registration 'coming soon'. Academic research conference, so listed for staff."
+  },
+  {
    "added": "2026-11-15",
    "aud": [
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Check site",
    "dateStatus": "confirmed",
    "desc": "Supply chain and intralogistics show with autonomous mobile robots, picking robots and vision systems.",
@@ -2177,7 +2391,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Check site",
    "dateStatus": "confirmed",
    "desc": "Industry 4.0 conference and showcase on automation, AI, robotics and smart manufacturing.",
@@ -2219,7 +2433,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Paid (US$299; group discounts)",
    "dateStatus": "confirmed",
    "desc": "Summit on conversational AI, chatbots and AI for customer experience.",
@@ -2252,10 +2466,49 @@
    "regNote": "Organiser ticket page confirms 20 Aug 2027."
   },
   {
+   "id": "ado27",
+   "name": "Asia DevOps Conference Singapore 2027",
+   "start": "2027-08-27",
+   "end": "2027-08-27",
+   "dateStatus": "confirmed",
+   "venue": "Pan Pacific Singapore, Singapore",
+   "org": "Asia DevOps Conferences",
+   "desc": "One-day conference on DevOps, platform engineering and cloud automation.",
+   "type": "conference",
+   "fit": {
+    "cmo": [
+     3,
+     "DevOps, infrastructure automation, cloud service operation"
+    ],
+    "iad": [
+     1,
+     "'Software Development Practices'"
+    ],
+    "cns": [
+     1,
+     "'Cloud Security', 'Container Security'"
+    ]
+   },
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-17",
+   "cost": "Free pass for end-user organisations; vendors and consultancies pay",
+   "free": true,
+   "url": "https://asiadevopsconferences.com/event/singapore-27-august-2027/",
+   "reg": "open",
+   "source": {
+    "label": "asiadevopsconferences.com",
+    "url": "https://asiadevopsconferences.com/event/singapore-27-august-2027/"
+   },
+   "checked": "2026-12-21",
+   "added": "2026-12-21",
+   "regNote": "By-invite event for DevOps leaders, so listed for staff."
+  },
+  {
+   "aud": [
+    "Staff"
+   ],
+   "checked": "2026-12-21",
    "cost": "Paid (Pro pass US$999 early rate; regular US$1,999)",
    "dateNote": "Moved from June to September. A 36-hour hackathon runs 7–9 Sep.",
    "dateStatus": "confirmed",
@@ -2328,7 +2581,7 @@
     "label": "singaporetechnologyweek.com",
     "url": "https://www.singaporetechnologyweek.com/data-centre-world"
    },
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-11-23"
   },
   {
@@ -2336,7 +2589,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Free trade visitor registration",
    "dateStatus": "confirmed",
    "desc": "Co-located shows including Cloud & AI Infrastructure Asia, Data Centre World Asia, Cyber Security World Asia, DevOps Live and Big Data & AI World.",
@@ -2391,7 +2644,7 @@
     "Staff",
     "Students"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Exhibition pass (check site)",
    "dateStatus": "confirmed",
    "desc": "Asia's cybersecurity conference and exhibition, the anchor event of SICW.",
@@ -2438,7 +2691,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Mostly by invitation",
    "dateNote": "Save-the-date on official SICW site",
    "dateStatus": "confirmed",
@@ -2506,7 +2759,7 @@
     "label": "switchsg.org",
     "url": "https://switchsg.org/"
    },
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-11-23",
    "regNote": "Mailing-list sign-up only so far.",
    "updated": "2026-12-06",
@@ -2549,7 +2802,7 @@
     "label": "prointegrationfuture.asia",
     "url": "https://www.prointegrationfuture.asia/"
    },
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-12-15"
   },
   {
@@ -2594,7 +2847,7 @@
     "label": "safetysecurityasia.com",
     "url": "https://www.safetysecurityasia.com/"
    },
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-12-15",
    "updated": "2026-12-17",
    "changeNote": "Organiser confirms a free pass covering 5 co-located shows."
@@ -2603,7 +2856,7 @@
    "aud": [
     "Staff"
    ],
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "cost": "Paid (super early-bird S$499 until 15 Jan 2027)",
    "dateNote": "Super Early Bird delegate pass S$499 until 15 Jan 2027.",
    "dateStatus": "confirmed",
@@ -2676,7 +2929,7 @@
     "url": "https://2027.ieeespsummit.org/"
    },
    "ai": true,
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-12-15"
   },
   {
@@ -2716,7 +2969,7 @@
     "url": "https://cai.ieee.org/2027/"
    },
    "ai": true,
-   "checked": "2026-12-17",
+   "checked": "2026-12-21",
    "added": "2026-11-15",
    "updated": "2026-12-06",
    "changeNote": "Runs 30 Nov–2 Dec 2027 at Marina Bay Sands; registration not open yet."

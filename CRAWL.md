@@ -92,14 +92,16 @@ Do NOT add investment/real-estate/executive deal summits (e.g. Data Center Inves
 ## Waiting for confirmation (removed until the organiser announces dates; check every run, add back once confirmed)
 - AWS Summit Singapore 2027 and 2028 (aws.amazon.com/events/summits/singapore)
 - AWS Public Sector Day Singapore 2027 (with GovInsider)
-- Microsoft AI Tour Singapore 2027
+- Microsoft AI Tour Singapore 2027 (now called Microsoft Frontier Tour; city list: frontiertour.microsoft.com, open the city directory)
 - Google I/O Extended Singapore 2027 (GDG Singapore)
 - Snowflake World Tour Singapore 2027
 - Databricks Data + AI World Tour Singapore 2027
 - National Robotics Competition 2027 (Science Centre Singapore)
 - World Robot Olympiad Singapore Nationals 2027 (Space Faculty)
 - ROSCon Singapore 2027 (note: ROSCon Global 2027 is in Krakow, Poland; only add a Singapore edition)
-- Drones & Uncrewed Asia 2027 (Montgomery Group, with Geo Connect Asia; aggregators list 17-18 Mar 2027 at Sands Expo; confirm on the organiser site)
 - GITEX AI Asia 2027 (gitexasia.com contradicts itself: page title says 26-28 May 2027 at Singapore EXPO, newsroom says 29-30 Apr 2027 at Marina Bay Sands; add back only when the organiser shows one set of dates)
 - Cisco Connect Singapore 2027 (the cisco.com Singapore page still shows the 2026 event; search snippets saying 'coming soon' are not enough)
+- The AI Summit Singapore 2027 (removed 2026-12-21: asiatechxsg.com now files it under past events and names no 2027 edition; ATxEnterprise has an AI Stage instead)
+- Oracle AI World Tour Singapore 2027 (oracle.com/sg/ai-world-tour)
+- MTX (Milipol TechX) 2028 (listings say 5-7 Apr 2028 at Sands Expo; confirm on the organiser site)
 - 2028 editions: Asia Photonics Expo, GITEX AI Asia, Asia Tech x Singapore, GovWare, Singapore International Cyber Week, Tech Week Singapore
